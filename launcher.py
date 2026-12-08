@@ -11,7 +11,7 @@ import time
 import urllib.request
 import webbrowser
 
-VERSION='1.0.0'
+VERSION='1.0.1'
 DEFAULT_PORT=18767
 
 def arguments():

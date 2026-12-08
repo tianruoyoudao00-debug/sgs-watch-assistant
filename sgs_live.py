@@ -22,7 +22,7 @@ def room_id(value):
 
 def resolve(room):
     r=requests.get('https://api.live.bilibili.com/xlive/web-room/v2/index/getRoomPlayInfo',params={
-        'room_id':room,'protocol':'0,1','format':'0,1,2','codec':'0','qn':'250','platform':'web','ptype':'8'
+        'room_id':room,'protocol':'0,1','format':'0,1,2','codec':'0','qn':'10000','platform':'web','ptype':'8'
     },headers={'User-Agent':'Mozilla/5.0','Referer':'https://live.bilibili.com/'+room},timeout=(4,10))
     r.raise_for_status();response=r.json()
     if response.get('code')!=0:raise ValueError('直播平台返回：'+str(response.get('message','无法获取直播信息')))

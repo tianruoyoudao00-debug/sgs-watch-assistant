@@ -29,11 +29,9 @@ class FramePump:
                 ok,frame=cap.retrieve()
                 if not ok:continue
                 sampled=now;sequence+=1
-                h,w=frame.shape[:2];ratio=min(1280/w,720/h)
+                h,w=frame.shape[:2];ratio=min(1,1920/w,1080/h)
                 nw,nh=max(1,round(w*ratio)),max(1,round(h*ratio))
                 frame=cv2.resize(frame,(nw,nh),interpolation=cv2.INTER_AREA if ratio<1 else cv2.INTER_LINEAR)
-                left=(1280-nw)//2;top=(720-nh)//2
-                frame=cv2.copyMakeBorder(frame,top,720-nh-top,left,1280-nw-left,cv2.BORDER_CONSTANT,value=0)
                 image=Image.fromarray(cv2.cvtColor(frame,cv2.COLOR_BGR2RGB))
                 with self.condition:self.latest=(sequence,image,time.time());self.condition.notify_all()
         except Exception:

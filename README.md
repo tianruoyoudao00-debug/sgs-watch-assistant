@@ -4,7 +4,7 @@ Windows 本机网页工具，面向《三国杀移动版》直播和视频：识
 
 ## 下载使用
 
-在 [Releases](https://github.com/tianruoyoudao00-debug/sgs-watch-assistant/releases/latest) 下载 `SGSWatchAssistant-1.0.0-windows-x64.exe`，双击启动。无需安装 Python、OCR 或 FFmpeg，适用于 Windows 10/11 x64。
+在 [Releases](https://github.com/tianruoyoudao00-debug/sgs-watch-assistant/releases/latest) 下载 `SGSWatchAssistant-1.0.1-windows-x64.exe`，双击启动。无需安装 Python、OCR 或 FFmpeg，适用于 Windows 10/11 x64。
 
 程序自动打开本机浏览器。输入 B 站直播间链接或数字房间号，点击“开始后台检测”。直接直播源检测在浏览器切后台、直播窗口最小化后仍可继续；程序退出、电脑休眠或网络中断时无法继续。平台可能调整公开直播接口，受限或未开播的房间无法连接。
 
@@ -12,7 +12,7 @@ Windows 本机网页工具，面向《三国杀移动版》直播和视频：识
 
 ## 功能
 
-- 自动寻找竖排武将姓名，使用姓名索引过滤其他文字；连续两次确认，短暂漏识别保留至多 60 秒，可手动清空。
+- 自动寻找竖排名牌及武将卡框中的横排姓名，使用姓名索引过滤其他文字；连续两次确认，短暂漏识别保留至多 60 秒，可手动清空。
 - 模式可手动选择，也可依据画面中的明确模式文字自动判断；证据不足时显示待确认。
 - 奇技斗地主可独立查询额外技能；支持已收录的衍生技能和衍生牌说明。未收录内容会提示核对。
 - 武将与技能说明纵向阅读，可放大；四个面板可拖动、缩放、固定和恢复布局。

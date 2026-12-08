@@ -25,7 +25,7 @@ def home():
 
 @app.get('/api/health')
 def health():
-    return jsonify({'app':'sgs-web','version':'1.0.0'})
+    return jsonify({'app':'sgs-web','version':'1.0.1'})
 
 @app.post('/api/live/start')
 def live_start():

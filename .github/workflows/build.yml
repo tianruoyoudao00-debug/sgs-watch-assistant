@@ -19,7 +19,7 @@ jobs:
       - name: Test bundled OCR
         shell: pwsh
         run: |
-          $executable = (Resolve-Path dist/SGSWatchAssistant-1.0.0-windows-x64.exe).Path
+          $executable = (Resolve-Path dist/SGSWatchAssistant-1.0.1-windows-x64.exe).Path
           $process = Start-Process -FilePath $executable -ArgumentList '--self-test --data-dir runtime-data --report selftest.json' -WindowStyle Hidden -Wait -PassThru
           if ($process.ExitCode -ne 0) { throw 'Executable self-test failed' }
           if (-not (Get-Content selftest.json | ConvertFrom-Json).ok) { throw 'Missing success report' }

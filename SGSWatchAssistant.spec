@@ -14,6 +14,6 @@ a=Analysis([str(root/'launcher.py')],pathex=[str(root)],binaries=binaries,datas=
     excludes=['torch','tensorflow','pandas','matplotlib','scipy','sympy','IPython','pytest','notebook','tkinter'],
     noarchive=False,optimize=1)
 pyz=PYZ(a.pure)
-exe=EXE(pyz,a.scripts,a.binaries,a.datas,[],name='SGSWatchAssistant-1.0.0-windows-x64',
+exe=EXE(pyz,a.scripts,a.binaries,a.datas,[],name='SGSWatchAssistant-1.0.1-windows-x64',
     debug=False,bootloader_ignore_signals=False,strip=False,upx=False,console=False,
     disable_windowed_traceback=True,icon=str(root/'assets'/'app.ico'))

@@ -53,4 +53,30 @@ class CoreTests(unittest.TestCase):
         self.assertNotIn(b'<script src="https:',response.data)
         response.close()
 
+    def test_horizontal_chat_name_needs_portrait(self):
+        import numpy as np
+        from sgs_generals import GeneralReader
+        reader=GeneralReader()
+        reader.text_boxes=[np.array([[10,100],[90,100],[90,125],[10,125]],dtype=float)]
+        # A horizontal general name in a plain chat area must not reach OCR.
+        self.assertEqual(reader.read_horizontal(np.zeros((360,640,3),dtype=np.uint8)),[])
+
+    def test_static_scene_is_periodically_rechecked(self):
+        import numpy as np
+        from PIL import Image
+        from sgs_generals import GeneralReader
+        from unittest.mock import Mock
+        reader=GeneralReader();reader.engine=Mock()
+        reader.engine.text_det.return_value=(None,0)
+        image=Image.new('RGB',(640,360),'black')
+        with patch('sgs_generals.time.monotonic',return_value=100):reader.read(image)
+        with patch('sgs_generals.time.monotonic',return_value=101):reader.read(image)
+        self.assertEqual(reader.engine.text_det.call_count,1)
+        with patch('sgs_generals.time.monotonic',return_value=104):reader.read(image)
+        self.assertEqual(reader.engine.text_det.call_count,2)
+
+    def test_name_variant_matches_index(self):
+        from sgs_generals import GeneralReader
+        self.assertEqual(GeneralReader().validate_name('麴义'),'麹义')
+
 if __name__=='__main__':unittest.main()
