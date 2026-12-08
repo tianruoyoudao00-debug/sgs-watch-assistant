@@ -1,0 +1,10083 @@
+{
+  "302": {
+    "id": 302,
+    "name": "诸葛果",
+    "nation": "蜀",
+    "life": 3,
+    "skills": [
+      {
+        "name": "祈禳",
+        "desc": ""
+      },
+      {
+        "name": "羽化",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "303": {
+    "id": 303,
+    "name": "曹纯",
+    "nation": "魏",
+    "life": 4,
+    "skills": [
+      {
+        "name": "缮甲",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "404": {
+    "id": 404,
+    "name": "吴景",
+    "nation": "吴",
+    "life": 4,
+    "skills": [
+      {
+        "name": "合击",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "26": {
+    "id": 26,
+    "name": "黄忠",
+    "nation": "蜀",
+    "life": 4,
+    "skills": [
+      {
+        "name": "烈弓",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "307": {
+    "id": 307,
+    "name": "界·黄忠",
+    "nation": "蜀",
+    "life": 4,
+    "skills": [
+      {
+        "name": "烈弓",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "436": {
+    "id": 436,
+    "name": "星·黄忠",
+    "nation": "群",
+    "life": 4,
+    "skills": [
+      {
+        "name": "势敌",
+        "desc": ""
+      },
+      {
+        "name": "义释",
+        "desc": ""
+      },
+      {
+        "name": "骑射",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "444": {
+    "id": 444,
+    "name": "谋·黄忠",
+    "nation": "蜀",
+    "life": 4,
+    "skills": [
+      {
+        "name": "烈弓",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "354": {
+    "id": 354,
+    "name": "张翼",
+    "nation": "蜀",
+    "life": 4,
+    "skills": [
+      {
+        "name": "执义",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "426": {
+    "id": 426,
+    "name": "高览",
+    "nation": "群",
+    "life": 4,
+    "skills": [
+      {
+        "name": "峻攻",
+        "desc": ""
+      },
+      {
+        "name": "等力",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "271": {
+    "id": 271,
+    "name": "神刘备",
+    "nation": "神",
+    "life": 6,
+    "skills": [
+      {
+        "name": "龙怒",
+        "desc": ""
+      },
+      {
+        "name": "结营",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "4": {
+    "id": 4,
+    "name": "诸葛亮",
+    "nation": "蜀",
+    "life": 3,
+    "skills": [
+      {
+        "name": "观星",
+        "desc": ""
+      },
+      {
+        "name": "空城",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "142": {
+    "id": 142,
+    "name": "神诸葛亮",
+    "nation": "神",
+    "life": 3,
+    "skills": [
+      {
+        "name": "七星",
+        "desc": ""
+      },
+      {
+        "name": "狂风",
+        "desc": ""
+      },
+      {
+        "name": "大雾",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "234": {
+    "id": 234,
+    "name": "界·诸葛亮",
+    "nation": "蜀",
+    "life": 3,
+    "skills": [
+      {
+        "name": "观星",
+        "desc": ""
+      },
+      {
+        "name": "空城",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "571": {
+    "id": 571,
+    "name": "谋·诸葛亮",
+    "nation": "蜀",
+    "life": 3,
+    "skills": [
+      {
+        "name": "火计",
+        "desc": ""
+      },
+      {
+        "name": "看破",
+        "desc": ""
+      },
+      {
+        "name": "观星",
+        "desc": ""
+      },
+      {
+        "name": "空城",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "604": {
+    "id": 604,
+    "name": "友·诸葛亮",
+    "nation": "群",
+    "life": 3,
+    "skills": [
+      {
+        "name": "演策",
+        "desc": ""
+      },
+      {
+        "name": "方遒",
+        "desc": ""
+      },
+      {
+        "name": "共砺",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "563": {
+    "id": 563,
+    "name": "星·魏延",
+    "nation": "群",
+    "life": 4,
+    "skills": [
+      {
+        "name": "孤厉",
+        "desc": ""
+      },
+      {
+        "name": "骜肆",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "293": {
+    "id": 293,
+    "name": "沙摩柯",
+    "nation": "蜀",
+    "life": 4,
+    "skills": [
+      {
+        "name": "蒺藜",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "89": {
+    "id": 89,
+    "name": "马良",
+    "nation": "蜀",
+    "life": 3,
+    "skills": [
+      {
+        "name": "自书",
+        "desc": ""
+      },
+      {
+        "name": "应援",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "1": {
+    "id": 1,
+    "name": "刘备",
+    "nation": "蜀",
+    "life": 4,
+    "skills": [
+      {
+        "name": "仁德",
+        "desc": ""
+      },
+      {
+        "name": "激将",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "2": {
+    "id": 2,
+    "name": "关羽",
+    "nation": "蜀",
+    "life": 4,
+    "skills": [
+      {
+        "name": "武圣",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "3": {
+    "id": 3,
+    "name": "张飞",
+    "nation": "蜀",
+    "life": 4,
+    "skills": [
+      {
+        "name": "咆哮",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "5": {
+    "id": 5,
+    "name": "赵云",
+    "nation": "蜀",
+    "life": 4,
+    "skills": [
+      {
+        "name": "龙胆",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "6": {
+    "id": 6,
+    "name": "马超",
+    "nation": "蜀",
+    "life": 4,
+    "skills": [
+      {
+        "name": "马术",
+        "desc": ""
+      },
+      {
+        "name": "铁骑",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "7": {
+    "id": 7,
+    "name": "黄月英",
+    "nation": "蜀",
+    "life": 3,
+    "skills": [
+      {
+        "name": "集智",
+        "desc": ""
+      },
+      {
+        "name": "奇才",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "8": {
+    "id": 8,
+    "name": "孙权",
+    "nation": "吴",
+    "life": 4,
+    "skills": [
+      {
+        "name": "制衡",
+        "desc": ""
+      },
+      {
+        "name": "救援",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "9": {
+    "id": 9,
+    "name": "甘宁",
+    "nation": "吴",
+    "life": 4,
+    "skills": [
+      {
+        "name": "奇袭",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "10": {
+    "id": 10,
+    "name": "吕蒙",
+    "nation": "吴",
+    "life": 4,
+    "skills": [
+      {
+        "name": "克己",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "11": {
+    "id": 11,
+    "name": "黄盖",
+    "nation": "吴",
+    "life": 4,
+    "skills": [
+      {
+        "name": "苦肉",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "12": {
+    "id": 12,
+    "name": "周瑜",
+    "nation": "吴",
+    "life": 3,
+    "skills": [
+      {
+        "name": "英姿",
+        "desc": ""
+      },
+      {
+        "name": "反间",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "13": {
+    "id": 13,
+    "name": "大乔",
+    "nation": "吴",
+    "life": 3,
+    "skills": [
+      {
+        "name": "国色",
+        "desc": ""
+      },
+      {
+        "name": "流离",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "14": {
+    "id": 14,
+    "name": "陆逊",
+    "nation": "吴",
+    "life": 3,
+    "skills": [
+      {
+        "name": "谦逊",
+        "desc": ""
+      },
+      {
+        "name": "连营",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "15": {
+    "id": 15,
+    "name": "曹操",
+    "nation": "魏",
+    "life": 4,
+    "skills": [
+      {
+        "name": "奸雄",
+        "desc": ""
+      },
+      {
+        "name": "护驾",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "16": {
+    "id": 16,
+    "name": "司马懿",
+    "nation": "魏",
+    "life": 3,
+    "skills": [
+      {
+        "name": "反馈",
+        "desc": ""
+      },
+      {
+        "name": "鬼才",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "17": {
+    "id": 17,
+    "name": "夏侯惇",
+    "nation": "魏",
+    "life": 4,
+    "skills": [
+      {
+        "name": "刚烈",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "18": {
+    "id": 18,
+    "name": "张辽",
+    "nation": "魏",
+    "life": 4,
+    "skills": [
+      {
+        "name": "突袭",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "19": {
+    "id": 19,
+    "name": "许褚",
+    "nation": "魏",
+    "life": 4,
+    "skills": [
+      {
+        "name": "裸衣",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "20": {
+    "id": 20,
+    "name": "郭嘉",
+    "nation": "魏",
+    "life": 3,
+    "skills": [
+      {
+        "name": "天妒",
+        "desc": ""
+      },
+      {
+        "name": "遗计",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "21": {
+    "id": 21,
+    "name": "甄姬",
+    "nation": "魏",
+    "life": 3,
+    "skills": [
+      {
+        "name": "洛神",
+        "desc": ""
+      },
+      {
+        "name": "倾国",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "22": {
+    "id": 22,
+    "name": "华佗",
+    "nation": "群",
+    "life": 3,
+    "skills": [
+      {
+        "name": "急救",
+        "desc": ""
+      },
+      {
+        "name": "青囊",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "23": {
+    "id": 23,
+    "name": "吕布",
+    "nation": "群",
+    "life": 4,
+    "skills": [
+      {
+        "name": "无双",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "24": {
+    "id": 24,
+    "name": "貂蝉",
+    "nation": "群",
+    "life": 3,
+    "skills": [
+      {
+        "name": "闭月",
+        "desc": ""
+      },
+      {
+        "name": "离间",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "25": {
+    "id": 25,
+    "name": "孙尚香",
+    "nation": "吴",
+    "life": 3,
+    "skills": [
+      {
+        "name": "枭姬",
+        "desc": ""
+      },
+      {
+        "name": "结姻",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "27": {
+    "id": 27,
+    "name": "魏延",
+    "nation": "蜀",
+    "life": 4,
+    "skills": [
+      {
+        "name": "狂骨",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "28": {
+    "id": 28,
+    "name": "夏侯渊",
+    "nation": "魏",
+    "life": 4,
+    "skills": [
+      {
+        "name": "神速",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "29": {
+    "id": 29,
+    "name": "曹仁",
+    "nation": "魏",
+    "life": 4,
+    "skills": [
+      {
+        "name": "据守",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "30": {
+    "id": 30,
+    "name": "小乔",
+    "nation": "吴",
+    "life": 3,
+    "skills": [
+      {
+        "name": "天香",
+        "desc": ""
+      },
+      {
+        "name": "红颜",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "31": {
+    "id": 31,
+    "name": "周泰",
+    "nation": "吴",
+    "life": 4,
+    "skills": [
+      {
+        "name": "不屈",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "32": {
+    "id": 32,
+    "name": "张角",
+    "nation": "群",
+    "life": 3,
+    "skills": [
+      {
+        "name": "雷击",
+        "desc": ""
+      },
+      {
+        "name": "鬼道",
+        "desc": ""
+      },
+      {
+        "name": "黄天",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "33": {
+    "id": 33,
+    "name": "于吉",
+    "nation": "群",
+    "life": 3,
+    "skills": [
+      {
+        "name": "蛊惑",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "34": {
+    "id": 34,
+    "name": "典韦",
+    "nation": "魏",
+    "life": 4,
+    "skills": [
+      {
+        "name": "强袭",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "35": {
+    "id": 35,
+    "name": "荀彧",
+    "nation": "魏",
+    "life": 3,
+    "skills": [
+      {
+        "name": "驱虎",
+        "desc": ""
+      },
+      {
+        "name": "节命",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "36": {
+    "id": 36,
+    "name": "庞统",
+    "nation": "蜀",
+    "life": 3,
+    "skills": [
+      {
+        "name": "连环",
+        "desc": ""
+      },
+      {
+        "name": "涅槃",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "37": {
+    "id": 37,
+    "name": "卧龙诸葛",
+    "nation": "蜀",
+    "life": 3,
+    "skills": [
+      {
+        "name": "八阵",
+        "desc": ""
+      },
+      {
+        "name": "火计",
+        "desc": ""
+      },
+      {
+        "name": "看破",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "38": {
+    "id": 38,
+    "name": "太史慈",
+    "nation": "吴",
+    "life": 4,
+    "skills": [
+      {
+        "name": "天义",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "39": {
+    "id": 39,
+    "name": "庞德",
+    "nation": "群",
+    "life": 4,
+    "skills": [
+      {
+        "name": "马术",
+        "desc": ""
+      },
+      {
+        "name": "猛进",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "40": {
+    "id": 40,
+    "name": "颜良文丑",
+    "nation": "群",
+    "life": 4,
+    "skills": [
+      {
+        "name": "双雄",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "81": {
+    "id": 81,
+    "name": "张宝",
+    "nation": "群",
+    "life": 3,
+    "skills": [
+      {
+        "name": "咒缚",
+        "desc": ""
+      },
+      {
+        "name": "影兵",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "82": {
+    "id": 82,
+    "name": "乐进",
+    "nation": "魏",
+    "life": 4,
+    "skills": [
+      {
+        "name": "骁果",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "83": {
+    "id": 83,
+    "name": "曹昂",
+    "nation": "魏",
+    "life": 4,
+    "skills": [
+      {
+        "name": "慷忾",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "84": {
+    "id": 84,
+    "name": "诸葛瑾",
+    "nation": "吴",
+    "life": 3,
+    "skills": [
+      {
+        "name": "缓释",
+        "desc": ""
+      },
+      {
+        "name": "弘援",
+        "desc": ""
+      },
+      {
+        "name": "明哲",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "85": {
+    "id": 85,
+    "name": "张星彩",
+    "nation": "蜀",
+    "life": 3,
+    "skills": [
+      {
+        "name": "甚贤",
+        "desc": ""
+      },
+      {
+        "name": "枪舞",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "86": {
+    "id": 86,
+    "name": "祖茂",
+    "nation": "吴",
+    "life": 4,
+    "skills": [
+      {
+        "name": "引兵",
+        "desc": ""
+      },
+      {
+        "name": "绝地",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "87": {
+    "id": 87,
+    "name": "丁奉",
+    "nation": "吴",
+    "life": 4,
+    "skills": [
+      {
+        "name": "短兵",
+        "desc": ""
+      },
+      {
+        "name": "奋迅",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "88": {
+    "id": 88,
+    "name": "潘凤",
+    "nation": "群",
+    "life": 4,
+    "skills": [
+      {
+        "name": "狂斧",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "90": {
+    "id": 90,
+    "name": "诸葛诞",
+    "nation": "魏",
+    "life": 4,
+    "skills": [
+      {
+        "name": "功獒",
+        "desc": ""
+      },
+      {
+        "name": "举义",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "91": {
+    "id": 91,
+    "name": "程昱",
+    "nation": "魏",
+    "life": 3,
+    "skills": [
+      {
+        "name": "设伏",
+        "desc": ""
+      },
+      {
+        "name": "贲育",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "92": {
+    "id": 92,
+    "name": "何太后",
+    "nation": "群",
+    "life": 3,
+    "skills": [
+      {
+        "name": "鸩毒",
+        "desc": ""
+      },
+      {
+        "name": "戚乱",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "93": {
+    "id": 93,
+    "name": "留赞",
+    "nation": "吴",
+    "life": 4,
+    "skills": [
+      {
+        "name": "奋音",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "94": {
+    "id": 94,
+    "name": "李丰",
+    "nation": "蜀",
+    "life": 3,
+    "skills": [
+      {
+        "name": "屯储",
+        "desc": ""
+      },
+      {
+        "name": "输粮",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "95": {
+    "id": 95,
+    "name": "朱灵",
+    "nation": "魏",
+    "life": 4,
+    "skills": [
+      {
+        "name": "战意",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "96": {
+    "id": 96,
+    "name": "孙鲁育",
+    "nation": "吴",
+    "life": 3,
+    "skills": [
+      {
+        "name": "穆穆",
+        "desc": ""
+      },
+      {
+        "name": "魅步",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "97": {
+    "id": 97,
+    "name": "文聘",
+    "nation": "魏",
+    "life": 4,
+    "skills": [
+      {
+        "name": "镇卫",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "98": {
+    "id": 98,
+    "name": "孙皓",
+    "nation": "吴",
+    "life": 5,
+    "skills": [
+      {
+        "name": "残蚀",
+        "desc": ""
+      },
+      {
+        "name": "仇海",
+        "desc": ""
+      },
+      {
+        "name": "归命",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "99": {
+    "id": 99,
+    "name": "SP姜维",
+    "nation": "魏",
+    "life": 4,
+    "skills": [
+      {
+        "name": "困奋",
+        "desc": ""
+      },
+      {
+        "name": "逢亮",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "100": {
+    "id": 100,
+    "name": "兀突骨",
+    "nation": "群",
+    "life": 15,
+    "skills": [
+      {
+        "name": "燃殇",
+        "desc": ""
+      },
+      {
+        "name": "悍勇",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "101": {
+    "id": 101,
+    "name": "曹植",
+    "nation": "魏",
+    "life": 3,
+    "skills": [
+      {
+        "name": "落英",
+        "desc": ""
+      },
+      {
+        "name": "酒诗",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "102": {
+    "id": 102,
+    "name": "高顺",
+    "nation": "群",
+    "life": 4,
+    "skills": [
+      {
+        "name": "陷阵",
+        "desc": ""
+      },
+      {
+        "name": "禁酒",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "103": {
+    "id": 103,
+    "name": "陈宫",
+    "nation": "群",
+    "life": 3,
+    "skills": [
+      {
+        "name": "明策",
+        "desc": ""
+      },
+      {
+        "name": "智迟",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "104": {
+    "id": 104,
+    "name": "法正",
+    "nation": "蜀",
+    "life": 3,
+    "skills": [
+      {
+        "name": "恩怨",
+        "desc": ""
+      },
+      {
+        "name": "眩惑",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "105": {
+    "id": 105,
+    "name": "凌统",
+    "nation": "吴",
+    "life": 4,
+    "skills": [
+      {
+        "name": "旋风",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "106": {
+    "id": 106,
+    "name": "马谡",
+    "nation": "蜀",
+    "life": 3,
+    "skills": [
+      {
+        "name": "散谣",
+        "desc": ""
+      },
+      {
+        "name": "制蛮",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "107": {
+    "id": 107,
+    "name": "吴国太",
+    "nation": "吴",
+    "life": 3,
+    "skills": [
+      {
+        "name": "甘露",
+        "desc": ""
+      },
+      {
+        "name": "补益",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "108": {
+    "id": 108,
+    "name": "徐盛",
+    "nation": "吴",
+    "life": 4,
+    "skills": [
+      {
+        "name": "破军",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "109": {
+    "id": 109,
+    "name": "于禁",
+    "nation": "魏",
+    "life": 4,
+    "skills": [
+      {
+        "name": "节钺",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "110": {
+    "id": 110,
+    "name": "张春华",
+    "nation": "魏",
+    "life": 3,
+    "skills": [
+      {
+        "name": "绝情",
+        "desc": ""
+      },
+      {
+        "name": "伤逝",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "111": {
+    "id": 111,
+    "name": "曹彰",
+    "nation": "魏",
+    "life": 4,
+    "skills": [
+      {
+        "name": "将驰",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "112": {
+    "id": 112,
+    "name": "王异",
+    "nation": "魏",
+    "life": 3,
+    "skills": [
+      {
+        "name": "贞烈",
+        "desc": ""
+      },
+      {
+        "name": "秘计",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "113": {
+    "id": 113,
+    "name": "荀攸",
+    "nation": "魏",
+    "life": 3,
+    "skills": [
+      {
+        "name": "奇策",
+        "desc": ""
+      },
+      {
+        "name": "智愚",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "114": {
+    "id": 114,
+    "name": "关兴张苞",
+    "nation": "蜀",
+    "life": 4,
+    "skills": [
+      {
+        "name": "父魂",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "115": {
+    "id": 115,
+    "name": "廖化",
+    "nation": "蜀",
+    "life": 4,
+    "skills": [
+      {
+        "name": "当先",
+        "desc": ""
+      },
+      {
+        "name": "伏枥",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "116": {
+    "id": 116,
+    "name": "界·马岱",
+    "nation": "蜀",
+    "life": 4,
+    "skills": [
+      {
+        "name": "马术",
+        "desc": ""
+      },
+      {
+        "name": "潜袭",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "117": {
+    "id": 117,
+    "name": "步练师",
+    "nation": "吴",
+    "life": 3,
+    "skills": [
+      {
+        "name": "安恤",
+        "desc": ""
+      },
+      {
+        "name": "追忆",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "118": {
+    "id": 118,
+    "name": "程普",
+    "nation": "吴",
+    "life": 4,
+    "skills": [
+      {
+        "name": "疬火",
+        "desc": ""
+      },
+      {
+        "name": "醇醪",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "119": {
+    "id": 119,
+    "name": "韩当",
+    "nation": "吴",
+    "life": 4,
+    "skills": [
+      {
+        "name": "弓骑",
+        "desc": ""
+      },
+      {
+        "name": "解烦",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "120": {
+    "id": 120,
+    "name": "界·华雄",
+    "nation": "群",
+    "life": 6,
+    "skills": [
+      {
+        "name": "耀武",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "41": {
+    "id": 41,
+    "name": "袁绍",
+    "nation": "群",
+    "life": 4,
+    "skills": [
+      {
+        "name": "乱击",
+        "desc": ""
+      },
+      {
+        "name": "血裔",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "42": {
+    "id": 42,
+    "name": "徐晃",
+    "nation": "魏",
+    "life": 4,
+    "skills": [
+      {
+        "name": "断粮",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "43": {
+    "id": 43,
+    "name": "曹丕",
+    "nation": "魏",
+    "life": 3,
+    "skills": [
+      {
+        "name": "行殇",
+        "desc": ""
+      },
+      {
+        "name": "放逐",
+        "desc": ""
+      },
+      {
+        "name": "颂威",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "44": {
+    "id": 44,
+    "name": "孙坚",
+    "nation": "吴",
+    "life": 4,
+    "skills": [
+      {
+        "name": "英魂",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "45": {
+    "id": 45,
+    "name": "董卓",
+    "nation": "群",
+    "life": 8,
+    "skills": [
+      {
+        "name": "酒池",
+        "desc": ""
+      },
+      {
+        "name": "肉林",
+        "desc": ""
+      },
+      {
+        "name": "崩坏",
+        "desc": ""
+      },
+      {
+        "name": "暴虐",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "46": {
+    "id": 46,
+    "name": "祝融",
+    "nation": "蜀",
+    "life": 4,
+    "skills": [
+      {
+        "name": "巨象",
+        "desc": ""
+      },
+      {
+        "name": "烈刃",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "47": {
+    "id": 47,
+    "name": "孟获",
+    "nation": "蜀",
+    "life": 4,
+    "skills": [
+      {
+        "name": "祸首",
+        "desc": ""
+      },
+      {
+        "name": "再起",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "48": {
+    "id": 48,
+    "name": "贾诩",
+    "nation": "群",
+    "life": 3,
+    "skills": [
+      {
+        "name": "完杀",
+        "desc": ""
+      },
+      {
+        "name": "乱武",
+        "desc": ""
+      },
+      {
+        "name": "帷幕",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "49": {
+    "id": 49,
+    "name": "鲁肃",
+    "nation": "吴",
+    "life": 3,
+    "skills": [
+      {
+        "name": "好施",
+        "desc": ""
+      },
+      {
+        "name": "缔盟",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "50": {
+    "id": 50,
+    "name": "张郃",
+    "nation": "魏",
+    "life": 4,
+    "skills": [
+      {
+        "name": "巧变",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "51": {
+    "id": 51,
+    "name": "邓艾",
+    "nation": "魏",
+    "life": 4,
+    "skills": [
+      {
+        "name": "屯田",
+        "desc": ""
+      },
+      {
+        "name": "凿险",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "52": {
+    "id": 52,
+    "name": "姜维",
+    "nation": "蜀",
+    "life": 4,
+    "skills": [
+      {
+        "name": "挑衅",
+        "desc": ""
+      },
+      {
+        "name": "志继",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "53": {
+    "id": 53,
+    "name": "刘禅",
+    "nation": "蜀",
+    "life": 3,
+    "skills": [
+      {
+        "name": "享乐",
+        "desc": ""
+      },
+      {
+        "name": "放权",
+        "desc": ""
+      },
+      {
+        "name": "若愚",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "54": {
+    "id": 54,
+    "name": "孙策",
+    "nation": "吴",
+    "life": 4,
+    "skills": [
+      {
+        "name": "激昂",
+        "desc": ""
+      },
+      {
+        "name": "魂姿",
+        "desc": ""
+      },
+      {
+        "name": "制霸",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "55": {
+    "id": 55,
+    "name": "张昭张纮",
+    "nation": "吴",
+    "life": 3,
+    "skills": [
+      {
+        "name": "直谏",
+        "desc": ""
+      },
+      {
+        "name": "固政",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "56": {
+    "id": 56,
+    "name": "左慈",
+    "nation": "群",
+    "life": 3,
+    "skills": [
+      {
+        "name": "化身",
+        "desc": ""
+      },
+      {
+        "name": "新生",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "57": {
+    "id": 57,
+    "name": "蔡文姬",
+    "nation": "群",
+    "life": 3,
+    "skills": [
+      {
+        "name": "悲歌",
+        "desc": ""
+      },
+      {
+        "name": "断肠",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "58": {
+    "id": 58,
+    "name": "孙茹",
+    "nation": "吴",
+    "life": 3,
+    "skills": [
+      {
+        "name": "影箭",
+        "desc": ""
+      },
+      {
+        "name": "释衅",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "59": {
+    "id": 59,
+    "name": "凌操",
+    "nation": "吴",
+    "life": 4,
+    "skills": [
+      {
+        "name": "独进",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "60": {
+    "id": 60,
+    "name": "伏完",
+    "nation": "群",
+    "life": 4,
+    "skills": [
+      {
+        "name": "谋溃",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "61": {
+    "id": 61,
+    "name": "刘协",
+    "nation": "群",
+    "life": 3,
+    "skills": [
+      {
+        "name": "天命",
+        "desc": ""
+      },
+      {
+        "name": "密诏",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "62": {
+    "id": 62,
+    "name": "灵雎",
+    "nation": "群",
+    "life": 3,
+    "skills": [
+      {
+        "name": "竭缘",
+        "desc": ""
+      },
+      {
+        "name": "焚心",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "63": {
+    "id": 63,
+    "name": "界·袁术",
+    "nation": "群",
+    "life": 4,
+    "skills": [
+      {
+        "name": "庸肆",
+        "desc": ""
+      },
+      {
+        "name": "觊玺",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "64": {
+    "id": 64,
+    "name": "SP公孙瓒",
+    "nation": "群",
+    "life": 4,
+    "skills": [
+      {
+        "name": "义从",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "65": {
+    "id": 65,
+    "name": "SP孙尚香",
+    "nation": "蜀",
+    "life": 3,
+    "skills": [
+      {
+        "name": "良助",
+        "desc": ""
+      },
+      {
+        "name": "返乡",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "66": {
+    "id": 66,
+    "name": "杨修",
+    "nation": "魏",
+    "life": 3,
+    "skills": [
+      {
+        "name": "啖酪",
+        "desc": ""
+      },
+      {
+        "name": "鸡肋",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "67": {
+    "id": 67,
+    "name": "SP庞德",
+    "nation": "魏",
+    "life": 4,
+    "skills": [
+      {
+        "name": "马术",
+        "desc": ""
+      },
+      {
+        "name": "决死",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "68": {
+    "id": 68,
+    "name": "SP关羽",
+    "nation": "魏",
+    "life": 4,
+    "skills": [
+      {
+        "name": "武圣",
+        "desc": ""
+      },
+      {
+        "name": "单骑",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "69": {
+    "id": 69,
+    "name": "SP马超",
+    "nation": "群",
+    "life": 4,
+    "skills": [
+      {
+        "name": "追击",
+        "desc": ""
+      },
+      {
+        "name": "誓仇",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "70": {
+    "id": 70,
+    "name": "SP赵云",
+    "nation": "群",
+    "life": 3,
+    "skills": [
+      {
+        "name": "龙胆",
+        "desc": ""
+      },
+      {
+        "name": "冲阵",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "71": {
+    "id": 71,
+    "name": "SP貂蝉",
+    "nation": "群",
+    "life": 3,
+    "skills": [
+      {
+        "name": "离魂",
+        "desc": ""
+      },
+      {
+        "name": "闭月",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "72": {
+    "id": 72,
+    "name": "SP贾诩",
+    "nation": "魏",
+    "life": 3,
+    "skills": [
+      {
+        "name": "缜略",
+        "desc": ""
+      },
+      {
+        "name": "间书",
+        "desc": ""
+      },
+      {
+        "name": "拥嫡",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "73": {
+    "id": 73,
+    "name": "SP曹仁",
+    "nation": "魏",
+    "life": 4,
+    "skills": [
+      {
+        "name": "伪溃",
+        "desc": ""
+      },
+      {
+        "name": "励战",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "74": {
+    "id": 74,
+    "name": "SP蔡文姬",
+    "nation": "魏",
+    "life": 3,
+    "skills": [
+      {
+        "name": "陈情",
+        "desc": ""
+      },
+      {
+        "name": "默识",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "75": {
+    "id": 75,
+    "name": "陈琳",
+    "nation": "魏",
+    "life": 3,
+    "skills": [
+      {
+        "name": "笔伐",
+        "desc": ""
+      },
+      {
+        "name": "颂词",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "76": {
+    "id": 76,
+    "name": "曹洪",
+    "nation": "魏",
+    "life": 4,
+    "skills": [
+      {
+        "name": "援护",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "77": {
+    "id": 77,
+    "name": "关银屏",
+    "nation": "蜀",
+    "life": 3,
+    "skills": [
+      {
+        "name": "雪恨",
+        "desc": ""
+      },
+      {
+        "name": "虎啸",
+        "desc": ""
+      },
+      {
+        "name": "武继",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "78": {
+    "id": 78,
+    "name": "夏侯霸",
+    "nation": "蜀",
+    "life": 4,
+    "skills": [
+      {
+        "name": "豹变",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "79": {
+    "id": 79,
+    "name": "大乔小乔",
+    "nation": "吴",
+    "life": 3,
+    "skills": [
+      {
+        "name": "星舞",
+        "desc": ""
+      },
+      {
+        "name": "落雁",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "80": {
+    "id": 80,
+    "name": "诸葛恪",
+    "nation": "吴",
+    "life": 3,
+    "skills": [
+      {
+        "name": "傲才",
+        "desc": ""
+      },
+      {
+        "name": "黩武",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "121": {
+    "id": 121,
+    "name": "刘表",
+    "nation": "群",
+    "life": 3,
+    "skills": [
+      {
+        "name": "自守",
+        "desc": ""
+      },
+      {
+        "name": "宗室",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "122": {
+    "id": 122,
+    "name": "钟会",
+    "nation": "魏",
+    "life": 4,
+    "skills": [
+      {
+        "name": "权计",
+        "desc": ""
+      },
+      {
+        "name": "自立",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "123": {
+    "id": 123,
+    "name": "曹冲",
+    "nation": "魏",
+    "life": 3,
+    "skills": [
+      {
+        "name": "称象",
+        "desc": ""
+      },
+      {
+        "name": "仁心",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "124": {
+    "id": 124,
+    "name": "郭淮",
+    "nation": "魏",
+    "life": 4,
+    "skills": [
+      {
+        "name": "精策",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "125": {
+    "id": 125,
+    "name": "满宠",
+    "nation": "魏",
+    "life": 3,
+    "skills": [
+      {
+        "name": "峻刑",
+        "desc": ""
+      },
+      {
+        "name": "御策",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "126": {
+    "id": 126,
+    "name": "关平",
+    "nation": "蜀",
+    "life": 4,
+    "skills": [
+      {
+        "name": "龙吟",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "127": {
+    "id": 127,
+    "name": "简雍",
+    "nation": "蜀",
+    "life": 3,
+    "skills": [
+      {
+        "name": "巧说",
+        "desc": ""
+      },
+      {
+        "name": "纵适",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "128": {
+    "id": 128,
+    "name": "刘封",
+    "nation": "蜀",
+    "life": 4,
+    "skills": [
+      {
+        "name": "陷嗣",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "129": {
+    "id": 129,
+    "name": "潘璋马忠",
+    "nation": "吴",
+    "life": 4,
+    "skills": [
+      {
+        "name": "夺刀",
+        "desc": ""
+      },
+      {
+        "name": "暗箭",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "130": {
+    "id": 130,
+    "name": "虞翻",
+    "nation": "吴",
+    "life": 3,
+    "skills": [
+      {
+        "name": "纵玄",
+        "desc": ""
+      },
+      {
+        "name": "直言",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "131": {
+    "id": 131,
+    "name": "朱然",
+    "nation": "吴",
+    "life": 4,
+    "skills": [
+      {
+        "name": "胆守",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "132": {
+    "id": 132,
+    "name": "伏皇后",
+    "nation": "群",
+    "life": 3,
+    "skills": [
+      {
+        "name": "惴恐",
+        "desc": ""
+      },
+      {
+        "name": "求援",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "133": {
+    "id": 133,
+    "name": "李儒",
+    "nation": "群",
+    "life": 3,
+    "skills": [
+      {
+        "name": "绝策",
+        "desc": ""
+      },
+      {
+        "name": "灭计",
+        "desc": ""
+      },
+      {
+        "name": "焚城",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "134": {
+    "id": 134,
+    "name": "界·法正",
+    "nation": "蜀",
+    "life": 3,
+    "skills": [
+      {
+        "name": "恩怨",
+        "desc": ""
+      },
+      {
+        "name": "眩惑",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "135": {
+    "id": 135,
+    "name": "徐庶",
+    "nation": "蜀",
+    "life": 3,
+    "skills": [
+      {
+        "name": "无言",
+        "desc": ""
+      },
+      {
+        "name": "举荐",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "136": {
+    "id": 136,
+    "name": "界·王异",
+    "nation": "魏",
+    "life": 3,
+    "skills": [
+      {
+        "name": "贞烈",
+        "desc": ""
+      },
+      {
+        "name": "秘计",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "137": {
+    "id": 137,
+    "name": "界·关兴张苞",
+    "nation": "蜀",
+    "life": 4,
+    "skills": [
+      {
+        "name": "父魂",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "138": {
+    "id": 138,
+    "name": "马岱",
+    "nation": "蜀",
+    "life": 4,
+    "skills": [
+      {
+        "name": "潜袭",
+        "desc": ""
+      },
+      {
+        "name": "马术",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "139": {
+    "id": 139,
+    "name": "神关羽",
+    "nation": "神",
+    "life": 5,
+    "skills": [
+      {
+        "name": "武神",
+        "desc": ""
+      },
+      {
+        "name": "武魂",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "140": {
+    "id": 140,
+    "name": "神吕蒙",
+    "nation": "神",
+    "life": 3,
+    "skills": [
+      {
+        "name": "涉猎",
+        "desc": ""
+      },
+      {
+        "name": "攻心",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "141": {
+    "id": 141,
+    "name": "神周瑜",
+    "nation": "神",
+    "life": 4,
+    "skills": [
+      {
+        "name": "琴音",
+        "desc": ""
+      },
+      {
+        "name": "业炎",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "143": {
+    "id": 143,
+    "name": "神曹操",
+    "nation": "神",
+    "life": 3,
+    "skills": [
+      {
+        "name": "归心",
+        "desc": ""
+      },
+      {
+        "name": "飞影",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "144": {
+    "id": 144,
+    "name": "神吕布",
+    "nation": "神",
+    "life": 5,
+    "skills": [
+      {
+        "name": "狂暴",
+        "desc": ""
+      },
+      {
+        "name": "无谋",
+        "desc": ""
+      },
+      {
+        "name": "无前",
+        "desc": ""
+      },
+      {
+        "name": "神愤",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "145": {
+    "id": 145,
+    "name": "神赵云",
+    "nation": "神",
+    "life": 2,
+    "skills": [
+      {
+        "name": "绝境",
+        "desc": ""
+      },
+      {
+        "name": "龙魂",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "146": {
+    "id": 146,
+    "name": "神司马懿",
+    "nation": "神",
+    "life": 4,
+    "skills": [
+      {
+        "name": "忍戒",
+        "desc": ""
+      },
+      {
+        "name": "拜印",
+        "desc": ""
+      },
+      {
+        "name": "连破",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "147": {
+    "id": 147,
+    "name": "界·周泰",
+    "nation": "吴",
+    "life": 4,
+    "skills": [
+      {
+        "name": "不屈",
+        "desc": ""
+      },
+      {
+        "name": "奋激",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "148": {
+    "id": 148,
+    "name": "界·于吉",
+    "nation": "群",
+    "life": 3,
+    "skills": [
+      {
+        "name": "蛊惑",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "149": {
+    "id": 149,
+    "name": "界·张角",
+    "nation": "群",
+    "life": 3,
+    "skills": [
+      {
+        "name": "雷击",
+        "desc": ""
+      },
+      {
+        "name": "鬼道",
+        "desc": ""
+      },
+      {
+        "name": "黄天",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "150": {
+    "id": 150,
+    "name": "华雄",
+    "nation": "群",
+    "life": 6,
+    "skills": [
+      {
+        "name": "耀武",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "151": {
+    "id": 151,
+    "name": "袁术",
+    "nation": "群",
+    "life": 4,
+    "skills": [
+      {
+        "name": "妄尊",
+        "desc": ""
+      },
+      {
+        "name": "同疾",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "152": {
+    "id": 152,
+    "name": "界·刘备",
+    "nation": "蜀",
+    "life": 4,
+    "skills": [
+      {
+        "name": "仁德",
+        "desc": ""
+      },
+      {
+        "name": "激将",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "153": {
+    "id": 153,
+    "name": "界·关羽",
+    "nation": "蜀",
+    "life": 4,
+    "skills": [
+      {
+        "name": "武圣",
+        "desc": ""
+      },
+      {
+        "name": "义绝",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "154": {
+    "id": 154,
+    "name": "界·张飞",
+    "nation": "蜀",
+    "life": 4,
+    "skills": [
+      {
+        "name": "咆哮",
+        "desc": ""
+      },
+      {
+        "name": "替身",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "155": {
+    "id": 155,
+    "name": "界·赵云",
+    "nation": "蜀",
+    "life": 4,
+    "skills": [
+      {
+        "name": "龙胆",
+        "desc": ""
+      },
+      {
+        "name": "涯角",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "156": {
+    "id": 156,
+    "name": "界·马超",
+    "nation": "蜀",
+    "life": 4,
+    "skills": [
+      {
+        "name": "马术",
+        "desc": ""
+      },
+      {
+        "name": "铁骑",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "157": {
+    "id": 157,
+    "name": "SP徐庶",
+    "nation": "蜀",
+    "life": 4,
+    "skills": [
+      {
+        "name": "诛害",
+        "desc": ""
+      },
+      {
+        "name": "潜心",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "158": {
+    "id": 158,
+    "name": "界·甘宁",
+    "nation": "吴",
+    "life": 4,
+    "skills": [
+      {
+        "name": "奇袭",
+        "desc": ""
+      },
+      {
+        "name": "奋威",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "159": {
+    "id": 159,
+    "name": "界·吕蒙",
+    "nation": "吴",
+    "life": 4,
+    "skills": [
+      {
+        "name": "克己",
+        "desc": ""
+      },
+      {
+        "name": "勤学",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "160": {
+    "id": 160,
+    "name": "界·黄盖",
+    "nation": "吴",
+    "life": 4,
+    "skills": [
+      {
+        "name": "苦肉",
+        "desc": ""
+      },
+      {
+        "name": "诈降",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "161": {
+    "id": 161,
+    "name": "界·周瑜",
+    "nation": "吴",
+    "life": 3,
+    "skills": [
+      {
+        "name": "英姿",
+        "desc": ""
+      },
+      {
+        "name": "反间",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "162": {
+    "id": 162,
+    "name": "界·大乔",
+    "nation": "吴",
+    "life": 3,
+    "skills": [
+      {
+        "name": "国色",
+        "desc": ""
+      },
+      {
+        "name": "流离",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "163": {
+    "id": 163,
+    "name": "界·陆逊",
+    "nation": "吴",
+    "life": 3,
+    "skills": [
+      {
+        "name": "谦逊",
+        "desc": ""
+      },
+      {
+        "name": "连营",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "164": {
+    "id": 164,
+    "name": "界·曹操",
+    "nation": "魏",
+    "life": 4,
+    "skills": [
+      {
+        "name": "奸雄",
+        "desc": ""
+      },
+      {
+        "name": "护驾",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "165": {
+    "id": 165,
+    "name": "界·司马懿",
+    "nation": "魏",
+    "life": 3,
+    "skills": [
+      {
+        "name": "反馈",
+        "desc": ""
+      },
+      {
+        "name": "鬼才",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "166": {
+    "id": 166,
+    "name": "界·夏侯惇",
+    "nation": "魏",
+    "life": 4,
+    "skills": [
+      {
+        "name": "刚烈",
+        "desc": ""
+      },
+      {
+        "name": "清俭",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "167": {
+    "id": 167,
+    "name": "界·张辽",
+    "nation": "魏",
+    "life": 4,
+    "skills": [
+      {
+        "name": "突袭",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "168": {
+    "id": 168,
+    "name": "界·许褚",
+    "nation": "魏",
+    "life": 4,
+    "skills": [
+      {
+        "name": "裸衣",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "169": {
+    "id": 169,
+    "name": "界·郭嘉",
+    "nation": "魏",
+    "life": 3,
+    "skills": [
+      {
+        "name": "天妒",
+        "desc": ""
+      },
+      {
+        "name": "遗计",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "170": {
+    "id": 170,
+    "name": "李典",
+    "nation": "魏",
+    "life": 3,
+    "skills": [
+      {
+        "name": "恂恂",
+        "desc": ""
+      },
+      {
+        "name": "忘隙",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "171": {
+    "id": 171,
+    "name": "界·华佗",
+    "nation": "群",
+    "life": 3,
+    "skills": [
+      {
+        "name": "急救",
+        "desc": ""
+      },
+      {
+        "name": "青囊",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "172": {
+    "id": 172,
+    "name": "界·吕布",
+    "nation": "群",
+    "life": 5,
+    "skills": [
+      {
+        "name": "无双",
+        "desc": ""
+      },
+      {
+        "name": "利驭",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "173": {
+    "id": 173,
+    "name": "公孙瓒",
+    "nation": "群",
+    "life": 4,
+    "skills": [
+      {
+        "name": "趫猛",
+        "desc": ""
+      },
+      {
+        "name": "义从",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "174": {
+    "id": 174,
+    "name": "曹真",
+    "nation": "魏",
+    "life": 4,
+    "skills": [
+      {
+        "name": "司敌",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "175": {
+    "id": 175,
+    "name": "韩浩史涣",
+    "nation": "魏",
+    "life": 4,
+    "skills": [
+      {
+        "name": "慎断",
+        "desc": ""
+      },
+      {
+        "name": "勇略",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "176": {
+    "id": 176,
+    "name": "陈群",
+    "nation": "魏",
+    "life": 3,
+    "skills": [
+      {
+        "name": "定品",
+        "desc": ""
+      },
+      {
+        "name": "法恩",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "177": {
+    "id": 177,
+    "name": "吴懿",
+    "nation": "蜀",
+    "life": 4,
+    "skills": [
+      {
+        "name": "奔袭",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "178": {
+    "id": 178,
+    "name": "周仓",
+    "nation": "蜀",
+    "life": 4,
+    "skills": [
+      {
+        "name": "忠勇",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "179": {
+    "id": 179,
+    "name": "张松",
+    "nation": "蜀",
+    "life": 3,
+    "skills": [
+      {
+        "name": "强识",
+        "desc": ""
+      },
+      {
+        "name": "献图",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "180": {
+    "id": 180,
+    "name": "孙鲁班",
+    "nation": "吴",
+    "life": 3,
+    "skills": [
+      {
+        "name": "谮毁",
+        "desc": ""
+      },
+      {
+        "name": "骄矜",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "181": {
+    "id": 181,
+    "name": "朱桓",
+    "nation": "吴",
+    "life": 4,
+    "skills": [
+      {
+        "name": "奋励",
+        "desc": ""
+      },
+      {
+        "name": "平寇",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "182": {
+    "id": 182,
+    "name": "顾雍",
+    "nation": "吴",
+    "life": 3,
+    "skills": [
+      {
+        "name": "慎行",
+        "desc": ""
+      },
+      {
+        "name": "秉壹",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "183": {
+    "id": 183,
+    "name": "沮授",
+    "nation": "群",
+    "life": 3,
+    "skills": [
+      {
+        "name": "渐营",
+        "desc": ""
+      },
+      {
+        "name": "矢北",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "184": {
+    "id": 184,
+    "name": "蔡夫人",
+    "nation": "群",
+    "life": 3,
+    "skills": [
+      {
+        "name": "窃听",
+        "desc": ""
+      },
+      {
+        "name": "献州",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "185": {
+    "id": 185,
+    "name": "曹叡",
+    "nation": "魏",
+    "life": 3,
+    "skills": [
+      {
+        "name": "恢拓",
+        "desc": ""
+      },
+      {
+        "name": "明鉴",
+        "desc": ""
+      },
+      {
+        "name": "兴衰",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "186": {
+    "id": 186,
+    "name": "曹休",
+    "nation": "魏",
+    "life": 4,
+    "skills": [
+      {
+        "name": "千驹",
+        "desc": ""
+      },
+      {
+        "name": "倾袭",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "187": {
+    "id": 187,
+    "name": "钟繇",
+    "nation": "魏",
+    "life": 3,
+    "skills": [
+      {
+        "name": "活墨",
+        "desc": ""
+      },
+      {
+        "name": "佐定",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "188": {
+    "id": 188,
+    "name": "刘谌",
+    "nation": "蜀",
+    "life": 4,
+    "skills": [
+      {
+        "name": "战绝",
+        "desc": ""
+      },
+      {
+        "name": "勤王",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "189": {
+    "id": 189,
+    "name": "夏侯氏",
+    "nation": "蜀",
+    "life": 3,
+    "skills": [
+      {
+        "name": "樵拾",
+        "desc": ""
+      },
+      {
+        "name": "燕语",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "190": {
+    "id": 190,
+    "name": "张嶷",
+    "nation": "蜀",
+    "life": 4,
+    "skills": [
+      {
+        "name": "怃戎",
+        "desc": ""
+      },
+      {
+        "name": "矢志",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "191": {
+    "id": 191,
+    "name": "孙休",
+    "nation": "吴",
+    "life": 3,
+    "skills": [
+      {
+        "name": "宴诛",
+        "desc": ""
+      },
+      {
+        "name": "兴学",
+        "desc": ""
+      },
+      {
+        "name": "诏缚",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "192": {
+    "id": 192,
+    "name": "朱治",
+    "nation": "吴",
+    "life": 4,
+    "skills": [
+      {
+        "name": "安国",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "193": {
+    "id": 193,
+    "name": "全琮",
+    "nation": "吴",
+    "life": 4,
+    "skills": [
+      {
+        "name": "邀名",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "194": {
+    "id": 194,
+    "name": "公孙渊",
+    "nation": "群",
+    "life": 4,
+    "skills": [
+      {
+        "name": "怀异",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "195": {
+    "id": 195,
+    "name": "郭图逢纪",
+    "nation": "群",
+    "life": 3,
+    "skills": [
+      {
+        "name": "急攻",
+        "desc": ""
+      },
+      {
+        "name": "饰非",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "196": {
+    "id": 196,
+    "name": "张鲁",
+    "nation": "群",
+    "life": 3,
+    "skills": [
+      {
+        "name": "义舍",
+        "desc": ""
+      },
+      {
+        "name": "布施",
+        "desc": ""
+      },
+      {
+        "name": "米道",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "197": {
+    "id": 197,
+    "name": "士燮",
+    "nation": "群",
+    "life": 3,
+    "skills": [
+      {
+        "name": "避乱",
+        "desc": ""
+      },
+      {
+        "name": "礼下",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "198": {
+    "id": 198,
+    "name": "蹋顿",
+    "nation": "群",
+    "life": 4,
+    "skills": [
+      {
+        "name": "乱战",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "199": {
+    "id": 199,
+    "name": "严白虎",
+    "nation": "群",
+    "life": 4,
+    "skills": [
+      {
+        "name": "雉盗",
+        "desc": ""
+      },
+      {
+        "name": "寄篱",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "200": {
+    "id": 200,
+    "name": "关索",
+    "nation": "蜀",
+    "life": 4,
+    "skills": [
+      {
+        "name": "征南",
+        "desc": ""
+      },
+      {
+        "name": "撷芳",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "281": {
+    "id": 281,
+    "name": "卑弥呼",
+    "nation": "群",
+    "life": 3,
+    "skills": [
+      {
+        "name": "纵傀",
+        "desc": ""
+      },
+      {
+        "name": "骨疽",
+        "desc": ""
+      },
+      {
+        "name": "拜假",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "282": {
+    "id": 282,
+    "name": "界·曹丕",
+    "nation": "魏",
+    "life": 3,
+    "skills": [
+      {
+        "name": "行殇",
+        "desc": ""
+      },
+      {
+        "name": "放逐",
+        "desc": ""
+      },
+      {
+        "name": "颂威",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "283": {
+    "id": 283,
+    "name": "界·孙坚",
+    "nation": "吴",
+    "life": 4,
+    "skills": [
+      {
+        "name": "英魂",
+        "desc": ""
+      },
+      {
+        "name": "破虏",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "284": {
+    "id": 284,
+    "name": "界·董卓",
+    "nation": "群",
+    "life": 8,
+    "skills": [
+      {
+        "name": "酒池",
+        "desc": ""
+      },
+      {
+        "name": "肉林",
+        "desc": ""
+      },
+      {
+        "name": "崩坏",
+        "desc": ""
+      },
+      {
+        "name": "暴虐",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "285": {
+    "id": 285,
+    "name": "吕岱",
+    "nation": "吴",
+    "life": 4,
+    "skills": [
+      {
+        "name": "勤国",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "286": {
+    "id": 286,
+    "name": "周鲂",
+    "nation": "吴",
+    "life": 3,
+    "skills": [
+      {
+        "name": "断发",
+        "desc": ""
+      },
+      {
+        "name": "诱敌",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "287": {
+    "id": 287,
+    "name": "刘繇",
+    "nation": "群",
+    "life": 4,
+    "skills": [
+      {
+        "name": "戡难",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "288": {
+    "id": 288,
+    "name": "曹婴",
+    "nation": "魏",
+    "life": 4,
+    "skills": [
+      {
+        "name": "凌人",
+        "desc": ""
+      },
+      {
+        "name": "伏间",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "289": {
+    "id": 289,
+    "name": "审配",
+    "nation": "群",
+    "life": 3,
+    "skills": [
+      {
+        "name": "守邺",
+        "desc": ""
+      },
+      {
+        "name": "烈直",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "290": {
+    "id": 290,
+    "name": "界·邓艾",
+    "nation": "魏",
+    "life": 4,
+    "skills": [
+      {
+        "name": "屯田",
+        "desc": ""
+      },
+      {
+        "name": "凿险",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "291": {
+    "id": 291,
+    "name": "界·姜维",
+    "nation": "蜀",
+    "life": 4,
+    "skills": [
+      {
+        "name": "挑衅",
+        "desc": ""
+      },
+      {
+        "name": "志继",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "292": {
+    "id": 292,
+    "name": "界·蔡文姬",
+    "nation": "群",
+    "life": 3,
+    "skills": [
+      {
+        "name": "悲歌",
+        "desc": ""
+      },
+      {
+        "name": "断肠",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "294": {
+    "id": 294,
+    "name": "界·左慈",
+    "nation": "群",
+    "life": 3,
+    "skills": [
+      {
+        "name": "化身",
+        "desc": ""
+      },
+      {
+        "name": "新生",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "295": {
+    "id": 295,
+    "name": "界·孙策",
+    "nation": "吴",
+    "life": 4,
+    "skills": [
+      {
+        "name": "激昂",
+        "desc": ""
+      },
+      {
+        "name": "魂姿",
+        "desc": ""
+      },
+      {
+        "name": "制霸",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "296": {
+    "id": 296,
+    "name": "界·张昭张纮",
+    "nation": "吴",
+    "life": 3,
+    "skills": [
+      {
+        "name": "直谏",
+        "desc": ""
+      },
+      {
+        "name": "固政",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "297": {
+    "id": 297,
+    "name": "界·刘禅",
+    "nation": "蜀",
+    "life": 3,
+    "skills": [
+      {
+        "name": "享乐",
+        "desc": ""
+      },
+      {
+        "name": "放权",
+        "desc": ""
+      },
+      {
+        "name": "若愚",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "298": {
+    "id": 298,
+    "name": "胡金定",
+    "nation": "蜀",
+    "life": 6,
+    "skills": [
+      {
+        "name": "仁释",
+        "desc": ""
+      },
+      {
+        "name": "武缘",
+        "desc": ""
+      },
+      {
+        "name": "怀子",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "299": {
+    "id": 299,
+    "name": "何进",
+    "nation": "群",
+    "life": 4,
+    "skills": [
+      {
+        "name": "谋诛",
+        "desc": ""
+      },
+      {
+        "name": "延祸",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "300": {
+    "id": 300,
+    "name": "牛金",
+    "nation": "魏",
+    "life": 4,
+    "skills": [
+      {
+        "name": "挫锐",
+        "desc": ""
+      },
+      {
+        "name": "裂围",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "301": {
+    "id": 301,
+    "name": "韩遂",
+    "nation": "群",
+    "life": 4,
+    "skills": [
+      {
+        "name": "逆乱",
+        "desc": ""
+      },
+      {
+        "name": "骁袭",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "304": {
+    "id": 304,
+    "name": "祢衡",
+    "nation": "群",
+    "life": 3,
+    "skills": [
+      {
+        "name": "狂才",
+        "desc": ""
+      },
+      {
+        "name": "舌剑",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "305": {
+    "id": 305,
+    "name": "陶谦",
+    "nation": "群",
+    "life": 3,
+    "skills": [
+      {
+        "name": "招祸",
+        "desc": ""
+      },
+      {
+        "name": "义襄",
+        "desc": ""
+      },
+      {
+        "name": "揖让",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "306": {
+    "id": 306,
+    "name": "刘晔",
+    "nation": "魏",
+    "life": 3,
+    "skills": [
+      {
+        "name": "破橹",
+        "desc": ""
+      },
+      {
+        "name": "筹略",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "308": {
+    "id": 308,
+    "name": "界·魏延",
+    "nation": "蜀",
+    "life": 4,
+    "skills": [
+      {
+        "name": "狂骨",
+        "desc": ""
+      },
+      {
+        "name": "奇谋",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "309": {
+    "id": 309,
+    "name": "界·夏侯渊",
+    "nation": "魏",
+    "life": 4,
+    "skills": [
+      {
+        "name": "神速",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "310": {
+    "id": 310,
+    "name": "界·曹仁",
+    "nation": "魏",
+    "life": 4,
+    "skills": [
+      {
+        "name": "据守",
+        "desc": ""
+      },
+      {
+        "name": "解围",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "311": {
+    "id": 311,
+    "name": "界·小乔",
+    "nation": "吴",
+    "life": 3,
+    "skills": [
+      {
+        "name": "天香",
+        "desc": ""
+      },
+      {
+        "name": "红颜",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "312": {
+    "id": 312,
+    "name": "庞德公",
+    "nation": "群",
+    "life": 3,
+    "skills": [
+      {
+        "name": "评才",
+        "desc": ""
+      },
+      {
+        "name": "隐世",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "313": {
+    "id": 313,
+    "name": "司马徽",
+    "nation": "群",
+    "life": 3,
+    "skills": [
+      {
+        "name": "荐杰",
+        "desc": ""
+      },
+      {
+        "name": "称好",
+        "desc": ""
+      },
+      {
+        "name": "隐士",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "314": {
+    "id": 314,
+    "name": "甘夫人",
+    "nation": "蜀",
+    "life": 3,
+    "skills": [
+      {
+        "name": "淑慎",
+        "desc": ""
+      },
+      {
+        "name": "神智",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "316": {
+    "id": 316,
+    "name": "孔融",
+    "nation": "群",
+    "life": 3,
+    "skills": [
+      {
+        "name": "名士",
+        "desc": ""
+      },
+      {
+        "name": "礼让",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "317": {
+    "id": 317,
+    "name": "纪灵",
+    "nation": "群",
+    "life": 4,
+    "skills": [
+      {
+        "name": "双刃",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "318": {
+    "id": 318,
+    "name": "田丰",
+    "nation": "群",
+    "life": 3,
+    "skills": [
+      {
+        "name": "死谏",
+        "desc": ""
+      },
+      {
+        "name": "随势",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "319": {
+    "id": 319,
+    "name": "邹氏",
+    "nation": "群",
+    "life": 3,
+    "skills": [
+      {
+        "name": "祸水",
+        "desc": ""
+      },
+      {
+        "name": "倾城",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "320": {
+    "id": 320,
+    "name": "蒋琬费祎",
+    "nation": "蜀",
+    "life": 3,
+    "skills": [
+      {
+        "name": "生息",
+        "desc": ""
+      },
+      {
+        "name": "守成",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "321": {
+    "id": 321,
+    "name": "臧霸",
+    "nation": "魏",
+    "life": 4,
+    "skills": [
+      {
+        "name": "横江",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "241": {
+    "id": 241,
+    "name": "赵统赵广",
+    "nation": "蜀",
+    "life": 4,
+    "skills": [
+      {
+        "name": "翊赞",
+        "desc": ""
+      },
+      {
+        "name": "龙渊",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "242": {
+    "id": 242,
+    "name": "董允",
+    "nation": "蜀",
+    "life": 3,
+    "skills": [
+      {
+        "name": "秉正",
+        "desc": ""
+      },
+      {
+        "name": "舍宴",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "243": {
+    "id": 243,
+    "name": "吕虔",
+    "nation": "魏",
+    "life": 4,
+    "skills": [
+      {
+        "name": "威虏",
+        "desc": ""
+      },
+      {
+        "name": "赠刀",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "244": {
+    "id": 244,
+    "name": "sp庞统",
+    "nation": "吴",
+    "life": 3,
+    "skills": [
+      {
+        "name": "过论",
+        "desc": ""
+      },
+      {
+        "name": "送丧",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "245": {
+    "id": 245,
+    "name": "sp太史慈",
+    "nation": "群",
+    "life": 4,
+    "skills": [
+      {
+        "name": "击虚",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "246": {
+    "id": 246,
+    "name": "鲁芝",
+    "nation": "魏",
+    "life": 3,
+    "skills": [
+      {
+        "name": "清忠",
+        "desc": ""
+      },
+      {
+        "name": "卫境",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "247": {
+    "id": 247,
+    "name": "马云騄",
+    "nation": "蜀",
+    "life": 4,
+    "skills": [
+      {
+        "name": "凤魄",
+        "desc": ""
+      },
+      {
+        "name": "马术",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "248": {
+    "id": 248,
+    "name": "张梁",
+    "nation": "群",
+    "life": 4,
+    "skills": [
+      {
+        "name": "集军",
+        "desc": ""
+      },
+      {
+        "name": "方统",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "249": {
+    "id": 249,
+    "name": "严颜",
+    "nation": "蜀",
+    "life": 4,
+    "skills": [
+      {
+        "name": "拒战",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "250": {
+    "id": 250,
+    "name": "王平",
+    "nation": "蜀",
+    "life": 4,
+    "skills": [
+      {
+        "name": "飞军",
+        "desc": ""
+      },
+      {
+        "name": "兵略",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "251": {
+    "id": 251,
+    "name": "陆绩",
+    "nation": "吴",
+    "life": 3,
+    "skills": [
+      {
+        "name": "怀橘",
+        "desc": ""
+      },
+      {
+        "name": "遗礼",
+        "desc": ""
+      },
+      {
+        "name": "整论",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "252": {
+    "id": 252,
+    "name": "孙亮",
+    "nation": "吴",
+    "life": 3,
+    "skills": [
+      {
+        "name": "溃诛",
+        "desc": ""
+      },
+      {
+        "name": "掣政",
+        "desc": ""
+      },
+      {
+        "name": "立军",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "253": {
+    "id": 253,
+    "name": "蒯越蒯良",
+    "nation": "魏",
+    "life": 3,
+    "skills": [
+      {
+        "name": "荐降",
+        "desc": ""
+      },
+      {
+        "name": "审时",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "254": {
+    "id": 254,
+    "name": "许攸",
+    "nation": "群",
+    "life": 3,
+    "skills": [
+      {
+        "name": "成略",
+        "desc": ""
+      },
+      {
+        "name": "恃才",
+        "desc": ""
+      },
+      {
+        "name": "寸目",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "255": {
+    "id": 255,
+    "name": "卢植",
+    "nation": "群",
+    "life": 3,
+    "skills": [
+      {
+        "name": "明任",
+        "desc": ""
+      },
+      {
+        "name": "贞良",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "256": {
+    "id": 256,
+    "name": "刘琦",
+    "nation": "群",
+    "life": 3,
+    "skills": [
+      {
+        "name": "问计",
+        "desc": ""
+      },
+      {
+        "name": "屯江",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "257": {
+    "id": 257,
+    "name": "界·伊籍",
+    "nation": "蜀",
+    "life": 3,
+    "skills": [
+      {
+        "name": "机捷",
+        "desc": ""
+      },
+      {
+        "name": "急援",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "258": {
+    "id": 258,
+    "name": "马钧",
+    "nation": "魏",
+    "life": 3,
+    "skills": [
+      {
+        "name": "精械",
+        "desc": ""
+      },
+      {
+        "name": "巧思",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "259": {
+    "id": 259,
+    "name": "李傕",
+    "nation": "群",
+    "life": 6,
+    "skills": [
+      {
+        "name": "狼袭",
+        "desc": ""
+      },
+      {
+        "name": "亦算",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "260": {
+    "id": 260,
+    "name": "郭汜",
+    "nation": "群",
+    "life": 4,
+    "skills": [
+      {
+        "name": "贪狈",
+        "desc": ""
+      },
+      {
+        "name": "伺盗",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "261": {
+    "id": 261,
+    "name": "徐荣",
+    "nation": "群",
+    "life": 4,
+    "skills": [
+      {
+        "name": "凶镬",
+        "desc": ""
+      },
+      {
+        "name": "杀绝",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "262": {
+    "id": 262,
+    "name": "界·卧龙诸葛",
+    "nation": "蜀",
+    "life": 3,
+    "skills": [
+      {
+        "name": "八阵",
+        "desc": ""
+      },
+      {
+        "name": "火计",
+        "desc": ""
+      },
+      {
+        "name": "看破",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "263": {
+    "id": 263,
+    "name": "界·典韦",
+    "nation": "魏",
+    "life": 4,
+    "skills": [
+      {
+        "name": "强袭",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "264": {
+    "id": 264,
+    "name": "界·荀彧",
+    "nation": "魏",
+    "life": 3,
+    "skills": [
+      {
+        "name": "驱虎",
+        "desc": ""
+      },
+      {
+        "name": "节命",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "265": {
+    "id": 265,
+    "name": "SP司马昭",
+    "nation": "魏",
+    "life": 3,
+    "skills": [
+      {
+        "name": "怠攻",
+        "desc": ""
+      },
+      {
+        "name": "昭心",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "266": {
+    "id": 266,
+    "name": "王元姬",
+    "nation": "魏",
+    "life": 3,
+    "skills": [
+      {
+        "name": "谦冲",
+        "desc": ""
+      },
+      {
+        "name": "尚俭",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "267": {
+    "id": 267,
+    "name": "界·庞德",
+    "nation": "群",
+    "life": 4,
+    "skills": [
+      {
+        "name": "马术",
+        "desc": ""
+      },
+      {
+        "name": "鞬出",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "268": {
+    "id": 268,
+    "name": "界·庞统",
+    "nation": "蜀",
+    "life": 3,
+    "skills": [
+      {
+        "name": "连环",
+        "desc": ""
+      },
+      {
+        "name": "涅槃",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "269": {
+    "id": 269,
+    "name": "界·颜良文丑",
+    "nation": "群",
+    "life": 4,
+    "skills": [
+      {
+        "name": "双雄",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "270": {
+    "id": 270,
+    "name": "界·袁绍",
+    "nation": "群",
+    "life": 4,
+    "skills": [
+      {
+        "name": "乱击",
+        "desc": ""
+      },
+      {
+        "name": "血裔",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "272": {
+    "id": 272,
+    "name": "神陆逊",
+    "nation": "神",
+    "life": 4,
+    "skills": [
+      {
+        "name": "军略",
+        "desc": ""
+      },
+      {
+        "name": "摧克",
+        "desc": ""
+      },
+      {
+        "name": "绽火",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "273": {
+    "id": 273,
+    "name": "张济",
+    "nation": "群",
+    "life": 4,
+    "skills": [
+      {
+        "name": "掠命",
+        "desc": ""
+      },
+      {
+        "name": "屯军",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "274": {
+    "id": 274,
+    "name": "樊稠",
+    "nation": "群",
+    "life": 4,
+    "skills": [
+      {
+        "name": "兴乱",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "275": {
+    "id": 275,
+    "name": "界·徐晃",
+    "nation": "魏",
+    "life": 4,
+    "skills": [
+      {
+        "name": "断粮",
+        "desc": ""
+      },
+      {
+        "name": "截辎",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "276": {
+    "id": 276,
+    "name": "界·孟获",
+    "nation": "蜀",
+    "life": 4,
+    "skills": [
+      {
+        "name": "祸首",
+        "desc": ""
+      },
+      {
+        "name": "再起",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "277": {
+    "id": 277,
+    "name": "界·祝融",
+    "nation": "蜀",
+    "life": 4,
+    "skills": [
+      {
+        "name": "巨象",
+        "desc": ""
+      },
+      {
+        "name": "烈刃",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "278": {
+    "id": 278,
+    "name": "严畯",
+    "nation": "吴",
+    "life": 3,
+    "skills": [
+      {
+        "name": "观潮",
+        "desc": ""
+      },
+      {
+        "name": "逊贤",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "279": {
+    "id": 279,
+    "name": "杜畿",
+    "nation": "魏",
+    "life": 3,
+    "skills": [
+      {
+        "name": "安东",
+        "desc": ""
+      },
+      {
+        "name": "应势",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "280": {
+    "id": 280,
+    "name": "鲍三娘",
+    "nation": "蜀",
+    "life": 3,
+    "skills": [
+      {
+        "name": "姝勇",
+        "desc": ""
+      },
+      {
+        "name": "许身",
+        "desc": ""
+      },
+      {
+        "name": "镇南",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "366": {
+    "id": 366,
+    "name": "界·韩当",
+    "nation": "吴",
+    "life": 4,
+    "skills": [
+      {
+        "name": "弓骑",
+        "desc": ""
+      },
+      {
+        "name": "解烦",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "367": {
+    "id": 367,
+    "name": "界·程普",
+    "nation": "吴",
+    "life": 4,
+    "skills": [
+      {
+        "name": "疬火",
+        "desc": ""
+      },
+      {
+        "name": "醇醪",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "368": {
+    "id": 368,
+    "name": "界·钟会",
+    "nation": "魏",
+    "life": 4,
+    "skills": [
+      {
+        "name": "权计",
+        "desc": ""
+      },
+      {
+        "name": "自立",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "369": {
+    "id": 369,
+    "name": "界·曹彰",
+    "nation": "魏",
+    "life": 4,
+    "skills": [
+      {
+        "name": "将驰",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "370": {
+    "id": 370,
+    "name": "界·廖化",
+    "nation": "蜀",
+    "life": 4,
+    "skills": [
+      {
+        "name": "当先",
+        "desc": ""
+      },
+      {
+        "name": "伏枥",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "371": {
+    "id": 371,
+    "name": "界·步练师",
+    "nation": "吴",
+    "life": 3,
+    "skills": [
+      {
+        "name": "安恤",
+        "desc": ""
+      },
+      {
+        "name": "追忆",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "372": {
+    "id": 372,
+    "name": "界·刘表",
+    "nation": "群",
+    "life": 3,
+    "skills": [
+      {
+        "name": "自守",
+        "desc": ""
+      },
+      {
+        "name": "宗室",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "373": {
+    "id": 373,
+    "name": "邓芝",
+    "nation": "蜀",
+    "life": 3,
+    "skills": [
+      {
+        "name": "急盟",
+        "desc": ""
+      },
+      {
+        "name": "率言",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "374": {
+    "id": 374,
+    "name": "郑玄",
+    "nation": "群",
+    "life": 3,
+    "skills": [
+      {
+        "name": "整经",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "375": {
+    "id": 375,
+    "name": "星·张辽",
+    "nation": "群",
+    "life": 4,
+    "skills": [
+      {
+        "name": "威风",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "376": {
+    "id": 376,
+    "name": "星·甘宁",
+    "nation": "群",
+    "life": 4,
+    "skills": [
+      {
+        "name": "锦帆",
+        "desc": ""
+      },
+      {
+        "name": "射却",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "377": {
+    "id": 377,
+    "name": "星·徐晃",
+    "nation": "群",
+    "life": 4,
+    "skills": [
+      {
+        "name": "治严",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "378": {
+    "id": 378,
+    "name": "星·张郃",
+    "nation": "群",
+    "life": 4,
+    "skills": [
+      {
+        "name": "知略",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "379": {
+    "id": 379,
+    "name": "苏飞",
+    "nation": "群",
+    "life": 4,
+    "skills": [
+      {
+        "name": "诤荐",
+        "desc": ""
+      },
+      {
+        "name": "告援",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "380": {
+    "id": 380,
+    "name": "傅肜",
+    "nation": "蜀",
+    "life": 4,
+    "skills": [
+      {
+        "name": "血卫",
+        "desc": ""
+      },
+      {
+        "name": "烈斥",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "381": {
+    "id": 381,
+    "name": "界·公孙瓒",
+    "nation": "群",
+    "life": 4,
+    "skills": [
+      {
+        "name": "义从",
+        "desc": ""
+      },
+      {
+        "name": "趫猛",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "382": {
+    "id": 382,
+    "name": "丁原",
+    "nation": "群",
+    "life": 4,
+    "skills": [
+      {
+        "name": "备诛",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "383": {
+    "id": 383,
+    "name": "界·李儒",
+    "nation": "群",
+    "life": 3,
+    "skills": [
+      {
+        "name": "绝策",
+        "desc": ""
+      },
+      {
+        "name": "灭计",
+        "desc": ""
+      },
+      {
+        "name": "焚城",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "384": {
+    "id": 384,
+    "name": "界·满宠",
+    "nation": "魏",
+    "life": 3,
+    "skills": [
+      {
+        "name": "峻刑",
+        "desc": ""
+      },
+      {
+        "name": "御策",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "385": {
+    "id": 385,
+    "name": "界·简雍",
+    "nation": "蜀",
+    "life": 3,
+    "skills": [
+      {
+        "name": "巧说",
+        "desc": ""
+      },
+      {
+        "name": "纵适",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "386": {
+    "id": 386,
+    "name": "界·虞翻",
+    "nation": "吴",
+    "life": 3,
+    "skills": [
+      {
+        "name": "纵玄",
+        "desc": ""
+      },
+      {
+        "name": "直言",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "387": {
+    "id": 387,
+    "name": "司马师",
+    "nation": "魏",
+    "life": 4,
+    "skills": [
+      {
+        "name": "败移",
+        "desc": ""
+      },
+      {
+        "name": "景略",
+        "desc": ""
+      },
+      {
+        "name": "擅立",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "388": {
+    "id": 388,
+    "name": "羊徽瑜",
+    "nation": "魏",
+    "life": 3,
+    "skills": [
+      {
+        "name": "弘仪",
+        "desc": ""
+      },
+      {
+        "name": "劝封",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "389": {
+    "id": 389,
+    "name": "界·朱然",
+    "nation": "吴",
+    "life": 4,
+    "skills": [
+      {
+        "name": "胆守",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "390": {
+    "id": 390,
+    "name": "胡车儿",
+    "nation": "群",
+    "life": 4,
+    "skills": [
+      {
+        "name": "盗戟",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "391": {
+    "id": 391,
+    "name": "公孙康",
+    "nation": "群",
+    "life": 4,
+    "skills": [
+      {
+        "name": "据辽",
+        "desc": ""
+      },
+      {
+        "name": "讨灭",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "392": {
+    "id": 392,
+    "name": "界·郭淮",
+    "nation": "魏",
+    "life": 4,
+    "skills": [
+      {
+        "name": "精策",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "393": {
+    "id": 393,
+    "name": "界·潘璋马忠",
+    "nation": "吴",
+    "life": 4,
+    "skills": [
+      {
+        "name": "夺刀",
+        "desc": ""
+      },
+      {
+        "name": "暗箭",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "394": {
+    "id": 394,
+    "name": "界·伏皇后",
+    "nation": "群",
+    "life": 3,
+    "skills": [
+      {
+        "name": "惴恐",
+        "desc": ""
+      },
+      {
+        "name": "求援",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "395": {
+    "id": 395,
+    "name": "王粲",
+    "nation": "魏",
+    "life": 3,
+    "skills": [
+      {
+        "name": "七哀",
+        "desc": ""
+      },
+      {
+        "name": "善檄",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "396": {
+    "id": 396,
+    "name": "陈震",
+    "nation": "蜀",
+    "life": 3,
+    "skills": [
+      {
+        "name": "歃盟",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "397": {
+    "id": 397,
+    "name": "孙邵",
+    "nation": "吴",
+    "life": 3,
+    "skills": [
+      {
+        "name": "定仪",
+        "desc": ""
+      },
+      {
+        "name": "罪辞",
+        "desc": ""
+      },
+      {
+        "name": "辅弼",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "398": {
+    "id": 398,
+    "name": "荀谌",
+    "nation": "群",
+    "life": 3,
+    "skills": [
+      {
+        "name": "危迫",
+        "desc": ""
+      },
+      {
+        "name": "陈势",
+        "desc": ""
+      },
+      {
+        "name": "谋识",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "399": {
+    "id": 399,
+    "name": "南华老仙",
+    "nation": "群",
+    "life": 3,
+    "skills": [
+      {
+        "name": "御风",
+        "desc": ""
+      },
+      {
+        "name": "天书",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "400": {
+    "id": 400,
+    "name": "费祎",
+    "nation": "蜀",
+    "life": 3,
+    "skills": [
+      {
+        "name": "谏喻",
+        "desc": ""
+      },
+      {
+        "name": "生息",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "401": {
+    "id": 401,
+    "name": "骆统",
+    "nation": "吴",
+    "life": 4,
+    "skills": [
+      {
+        "name": "勤政",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "402": {
+    "id": 402,
+    "name": "杜预",
+    "nation": "群",
+    "life": 4,
+    "skills": [
+      {
+        "name": "武库",
+        "desc": ""
+      },
+      {
+        "name": "三陈",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "403": {
+    "id": 403,
+    "name": "辛毗",
+    "nation": "魏",
+    "life": 3,
+    "skills": [
+      {
+        "name": "引裾",
+        "desc": ""
+      },
+      {
+        "name": "持节",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "405": {
+    "id": 405,
+    "name": "糜夫人",
+    "nation": "蜀",
+    "life": 3,
+    "skills": [
+      {
+        "name": "闺秀",
+        "desc": ""
+      },
+      {
+        "name": "清玉",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "322": {
+    "id": 322,
+    "name": "糜夫人",
+    "nation": "蜀",
+    "life": 3,
+    "skills": [
+      {
+        "name": "闺秀",
+        "desc": ""
+      },
+      {
+        "name": "存嗣",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "323": {
+    "id": 323,
+    "name": "陈武董袭",
+    "nation": "吴",
+    "life": 4,
+    "skills": [
+      {
+        "name": "断绁",
+        "desc": ""
+      },
+      {
+        "name": "奋命",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "324": {
+    "id": 324,
+    "name": "张任",
+    "nation": "群",
+    "life": 4,
+    "skills": [
+      {
+        "name": "穿心",
+        "desc": ""
+      },
+      {
+        "name": "锋矢",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "325": {
+    "id": 325,
+    "name": "蒋钦",
+    "nation": "吴",
+    "life": 4,
+    "skills": [
+      {
+        "name": "尚义",
+        "desc": ""
+      },
+      {
+        "name": "鸟翔",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "326": {
+    "id": 326,
+    "name": "李傕郭汜",
+    "nation": "群",
+    "life": 4,
+    "skills": [
+      {
+        "name": "凶算",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "327": {
+    "id": 327,
+    "name": "吕范",
+    "nation": "吴",
+    "life": 3,
+    "skills": [
+      {
+        "name": "调度",
+        "desc": ""
+      },
+      {
+        "name": "典财",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "332": {
+    "id": 332,
+    "name": "神太史慈",
+    "nation": "神",
+    "life": 4,
+    "skills": [
+      {
+        "name": "笃烈",
+        "desc": ""
+      },
+      {
+        "name": "破围",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "333": {
+    "id": 333,
+    "name": "王凌",
+    "nation": "魏",
+    "life": 4,
+    "skills": [
+      {
+        "name": "星启",
+        "desc": ""
+      },
+      {
+        "name": "自缚",
+        "desc": ""
+      },
+      {
+        "name": "秘备",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "334": {
+    "id": 334,
+    "name": "卞夫人",
+    "nation": "魏",
+    "life": 3,
+    "skills": [
+      {
+        "name": "挽危",
+        "desc": ""
+      },
+      {
+        "name": "约俭",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "335": {
+    "id": 335,
+    "name": "孔融",
+    "nation": "群",
+    "life": 3,
+    "skills": [
+      {
+        "name": "名仕",
+        "desc": ""
+      },
+      {
+        "name": "礼让",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "336": {
+    "id": 336,
+    "name": "神郭嘉",
+    "nation": "神",
+    "life": 3,
+    "skills": [
+      {
+        "name": "慧识",
+        "desc": ""
+      },
+      {
+        "name": "天翊",
+        "desc": ""
+      },
+      {
+        "name": "辉逝",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "337": {
+    "id": 337,
+    "name": "神荀彧",
+    "nation": "神",
+    "life": 3,
+    "skills": [
+      {
+        "name": "天佐",
+        "desc": ""
+      },
+      {
+        "name": "灵策",
+        "desc": ""
+      },
+      {
+        "name": "定汉",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "338": {
+    "id": 338,
+    "name": "神孙策",
+    "nation": "神",
+    "life": 6,
+    "skills": [
+      {
+        "name": "英霸",
+        "desc": ""
+      },
+      {
+        "name": "覆海",
+        "desc": ""
+      },
+      {
+        "name": "冯河",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "339": {
+    "id": 339,
+    "name": "毌丘俭",
+    "nation": "魏",
+    "life": 4,
+    "skills": [
+      {
+        "name": "征荣",
+        "desc": ""
+      },
+      {
+        "name": "鸿举",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "340": {
+    "id": 340,
+    "name": "陈到",
+    "nation": "蜀",
+    "life": 4,
+    "skills": [
+      {
+        "name": "往烈",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "341": {
+    "id": 341,
+    "name": "诸葛瞻",
+    "nation": "蜀",
+    "life": 3,
+    "skills": [
+      {
+        "name": "罪论",
+        "desc": ""
+      },
+      {
+        "name": "父荫",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "342": {
+    "id": 342,
+    "name": "周妃",
+    "nation": "吴",
+    "life": 3,
+    "skills": [
+      {
+        "name": "良姻",
+        "desc": ""
+      },
+      {
+        "name": "箜声",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "343": {
+    "id": 343,
+    "name": "陆抗",
+    "nation": "吴",
+    "life": 4,
+    "skills": [
+      {
+        "name": "谦节",
+        "desc": ""
+      },
+      {
+        "name": "决堰",
+        "desc": ""
+      },
+      {
+        "name": "破势",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "344": {
+    "id": 344,
+    "name": "张绣",
+    "nation": "群",
+    "life": 4,
+    "skills": [
+      {
+        "name": "雄乱",
+        "desc": ""
+      },
+      {
+        "name": "从谏",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "345": {
+    "id": 345,
+    "name": "郝昭",
+    "nation": "魏",
+    "life": 4,
+    "skills": [
+      {
+        "name": "镇骨",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "346": {
+    "id": 346,
+    "name": "仲帝袁术",
+    "nation": "群",
+    "life": 4,
+    "skills": [
+      {
+        "name": "庸肆",
+        "desc": ""
+      },
+      {
+        "name": "伪帝",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "347": {
+    "id": 347,
+    "name": "神张辽",
+    "nation": "神",
+    "life": 4,
+    "skills": [
+      {
+        "name": "夺锐",
+        "desc": ""
+      },
+      {
+        "name": "止啼",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "348": {
+    "id": 348,
+    "name": "神甘宁",
+    "nation": "神",
+    "life": 6,
+    "skills": [
+      {
+        "name": "魄袭",
+        "desc": ""
+      },
+      {
+        "name": "劫营",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "349": {
+    "id": 349,
+    "name": "张琪瑛",
+    "nation": "群",
+    "life": 3,
+    "skills": [
+      {
+        "name": "法箓",
+        "desc": ""
+      },
+      {
+        "name": "真仪",
+        "desc": ""
+      },
+      {
+        "name": "点化",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "350": {
+    "id": 350,
+    "name": "许贡",
+    "nation": "吴",
+    "life": 3,
+    "skills": [
+      {
+        "name": "表召",
+        "desc": ""
+      },
+      {
+        "name": "业仇",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "351": {
+    "id": 351,
+    "name": "张恭",
+    "nation": "魏",
+    "life": 3,
+    "skills": [
+      {
+        "name": "遣信",
+        "desc": ""
+      },
+      {
+        "name": "镇行",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "352": {
+    "id": 352,
+    "name": "吕凯",
+    "nation": "蜀",
+    "life": 3,
+    "skills": [
+      {
+        "name": "图南",
+        "desc": ""
+      },
+      {
+        "name": "闭境",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "353": {
+    "id": 353,
+    "name": "卫温诸葛直",
+    "nation": "吴",
+    "life": 4,
+    "skills": [
+      {
+        "name": "浮海",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "355": {
+    "id": 355,
+    "name": "贾逵",
+    "nation": "魏",
+    "life": 4,
+    "skills": [
+      {
+        "name": "通渠",
+        "desc": ""
+      },
+      {
+        "name": "挽澜",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "356": {
+    "id": 356,
+    "name": "界·徐盛",
+    "nation": "吴",
+    "life": 4,
+    "skills": [
+      {
+        "name": "破军",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "357": {
+    "id": 357,
+    "name": "界·吴国太",
+    "nation": "吴",
+    "life": 3,
+    "skills": [
+      {
+        "name": "甘露",
+        "desc": ""
+      },
+      {
+        "name": "补益",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "358": {
+    "id": 358,
+    "name": "界·高顺",
+    "nation": "群",
+    "life": 4,
+    "skills": [
+      {
+        "name": "陷阵",
+        "desc": ""
+      },
+      {
+        "name": "禁酒",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "359": {
+    "id": 359,
+    "name": "杨彪",
+    "nation": "群",
+    "life": 3,
+    "skills": [
+      {
+        "name": "昭汉",
+        "desc": ""
+      },
+      {
+        "name": "让节",
+        "desc": ""
+      },
+      {
+        "name": "义争",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "360": {
+    "id": 360,
+    "name": "陈登",
+    "nation": "群",
+    "life": 3,
+    "skills": [
+      {
+        "name": "周旋",
+        "desc": ""
+      },
+      {
+        "name": "丰积",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "361": {
+    "id": 361,
+    "name": "董承",
+    "nation": "群",
+    "life": 4,
+    "skills": [
+      {
+        "name": "承诏",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "362": {
+    "id": 362,
+    "name": "杨仪",
+    "nation": "蜀",
+    "life": 3,
+    "skills": [
+      {
+        "name": "度断",
+        "desc": ""
+      },
+      {
+        "name": "共损",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "363": {
+    "id": 363,
+    "name": "界·于禁",
+    "nation": "魏",
+    "life": 4,
+    "skills": [
+      {
+        "name": "节钺",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "364": {
+    "id": 364,
+    "name": "界·曹植",
+    "nation": "魏",
+    "life": 3,
+    "skills": [
+      {
+        "name": "落英",
+        "desc": ""
+      },
+      {
+        "name": "酒诗",
+        "desc": ""
+      },
+      {
+        "name": "成章",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "365": {
+    "id": 365,
+    "name": "界·凌统",
+    "nation": "吴",
+    "life": 4,
+    "skills": [
+      {
+        "name": "旋风",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "201": {
+    "id": 201,
+    "name": "王朗",
+    "nation": "魏",
+    "life": 3,
+    "skills": [
+      {
+        "name": "鼓舌",
+        "desc": ""
+      },
+      {
+        "name": "激词",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "202": {
+    "id": 202,
+    "name": "司马朗",
+    "nation": "魏",
+    "life": 3,
+    "skills": [
+      {
+        "name": "郡兵",
+        "desc": ""
+      },
+      {
+        "name": "去疾",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "203": {
+    "id": 203,
+    "name": "SP黄月英",
+    "nation": "群",
+    "life": 3,
+    "skills": [
+      {
+        "name": "机巧",
+        "desc": ""
+      },
+      {
+        "name": "玲珑",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "204": {
+    "id": 204,
+    "name": "王基",
+    "nation": "魏",
+    "life": 3,
+    "skills": [
+      {
+        "name": "奇制",
+        "desc": ""
+      },
+      {
+        "name": "进趋",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "205": {
+    "id": 205,
+    "name": "步骘",
+    "nation": "吴",
+    "life": 3,
+    "skills": [
+      {
+        "name": "弘德",
+        "desc": ""
+      },
+      {
+        "name": "定叛",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "206": {
+    "id": 206,
+    "name": "李通",
+    "nation": "魏",
+    "life": 4,
+    "skills": [
+      {
+        "name": "推锋",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "207": {
+    "id": 207,
+    "name": "糜竺",
+    "nation": "蜀",
+    "life": 3,
+    "skills": [
+      {
+        "name": "资援",
+        "desc": ""
+      },
+      {
+        "name": "巨贾",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "208": {
+    "id": 208,
+    "name": "董白",
+    "nation": "群",
+    "life": 3,
+    "skills": [
+      {
+        "name": "连诛",
+        "desc": ""
+      },
+      {
+        "name": "黠慧",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "209": {
+    "id": 209,
+    "name": "赵襄",
+    "nation": "蜀",
+    "life": 4,
+    "skills": [
+      {
+        "name": "芳魂",
+        "desc": ""
+      },
+      {
+        "name": "扶汉",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "210": {
+    "id": 210,
+    "name": "贺齐",
+    "nation": "吴",
+    "life": 4,
+    "skills": [
+      {
+        "name": "绮胄",
+        "desc": ""
+      },
+      {
+        "name": "闪袭",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "211": {
+    "id": 211,
+    "name": "马忠",
+    "nation": "蜀",
+    "life": 4,
+    "skills": [
+      {
+        "name": "抚蛮",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "212": {
+    "id": 212,
+    "name": "阚泽",
+    "nation": "吴",
+    "life": 3,
+    "skills": [
+      {
+        "name": "下书",
+        "desc": ""
+      },
+      {
+        "name": "宽释",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "213": {
+    "id": 213,
+    "name": "王允",
+    "nation": "群",
+    "life": 3,
+    "skills": [
+      {
+        "name": "连计",
+        "desc": ""
+      },
+      {
+        "name": "谋逞",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "214": {
+    "id": 214,
+    "name": "麹义",
+    "nation": "群",
+    "life": 4,
+    "skills": [
+      {
+        "name": "伏骑",
+        "desc": ""
+      },
+      {
+        "name": "骄恣",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "215": {
+    "id": 215,
+    "name": "戏志才",
+    "nation": "魏",
+    "life": 3,
+    "skills": [
+      {
+        "name": "天妒",
+        "desc": ""
+      },
+      {
+        "name": "先辅",
+        "desc": ""
+      },
+      {
+        "name": "筹策",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "216": {
+    "id": 216,
+    "name": "孙乾",
+    "nation": "蜀",
+    "life": 3,
+    "skills": [
+      {
+        "name": "谦雅",
+        "desc": ""
+      },
+      {
+        "name": "说盟",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "217": {
+    "id": 217,
+    "name": "郭皇后",
+    "nation": "魏",
+    "life": 3,
+    "skills": [
+      {
+        "name": "矫诏",
+        "desc": ""
+      },
+      {
+        "name": "殚心",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "218": {
+    "id": 218,
+    "name": "李严",
+    "nation": "蜀",
+    "life": 3,
+    "skills": [
+      {
+        "name": "督粮",
+        "desc": ""
+      },
+      {
+        "name": "腹鳞",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "219": {
+    "id": 219,
+    "name": "孙登",
+    "nation": "吴",
+    "life": 4,
+    "skills": [
+      {
+        "name": "匡弼",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "220": {
+    "id": 220,
+    "name": "刘虞",
+    "nation": "群",
+    "life": 2,
+    "skills": [
+      {
+        "name": "止戈",
+        "desc": ""
+      },
+      {
+        "name": "宗祚",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "221": {
+    "id": 221,
+    "name": "岑昏",
+    "nation": "吴",
+    "life": 3,
+    "skills": [
+      {
+        "name": "极奢",
+        "desc": ""
+      },
+      {
+        "name": "链祸",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "222": {
+    "id": 222,
+    "name": "孙资刘放",
+    "nation": "魏",
+    "life": 3,
+    "skills": [
+      {
+        "name": "瑰藻",
+        "desc": ""
+      },
+      {
+        "name": "讥谀",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "223": {
+    "id": 223,
+    "name": "黄皓",
+    "nation": "蜀",
+    "life": 3,
+    "skills": [
+      {
+        "name": "寝情",
+        "desc": ""
+      },
+      {
+        "name": "贿生",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "224": {
+    "id": 224,
+    "name": "张让",
+    "nation": "群",
+    "life": 3,
+    "skills": [
+      {
+        "name": "滔乱",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "225": {
+    "id": 225,
+    "name": "辛宪英",
+    "nation": "魏",
+    "life": 3,
+    "skills": [
+      {
+        "name": "忠鉴",
+        "desc": ""
+      },
+      {
+        "name": "才识",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "226": {
+    "id": 226,
+    "name": "吴苋",
+    "nation": "蜀",
+    "life": 3,
+    "skills": [
+      {
+        "name": "福绵",
+        "desc": ""
+      },
+      {
+        "name": "怠宴",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "227": {
+    "id": 227,
+    "name": "徐氏",
+    "nation": "吴",
+    "life": 3,
+    "skills": [
+      {
+        "name": "问卦",
+        "desc": ""
+      },
+      {
+        "name": "伏诛",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "228": {
+    "id": 228,
+    "name": "曹节",
+    "nation": "群",
+    "life": 3,
+    "skills": [
+      {
+        "name": "守玺",
+        "desc": ""
+      },
+      {
+        "name": "惠民",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "229": {
+    "id": 229,
+    "name": "嵇康",
+    "nation": "魏",
+    "life": 3,
+    "skills": [
+      {
+        "name": "清弦",
+        "desc": ""
+      },
+      {
+        "name": "绝响",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "230": {
+    "id": 230,
+    "name": "秦宓",
+    "nation": "蜀",
+    "life": 3,
+    "skills": [
+      {
+        "name": "谏征",
+        "desc": ""
+      },
+      {
+        "name": "专对",
+        "desc": ""
+      },
+      {
+        "name": "天辩",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "231": {
+    "id": 231,
+    "name": "薛综",
+    "nation": "吴",
+    "life": 3,
+    "skills": [
+      {
+        "name": "复难",
+        "desc": ""
+      },
+      {
+        "name": "诫训",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "232": {
+    "id": 232,
+    "name": "蔡邕",
+    "nation": "群",
+    "life": 3,
+    "skills": [
+      {
+        "name": "辟撰",
+        "desc": ""
+      },
+      {
+        "name": "通博",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "233": {
+    "id": 233,
+    "name": "界·黄月英",
+    "nation": "蜀",
+    "life": 3,
+    "skills": [
+      {
+        "name": "集智",
+        "desc": ""
+      },
+      {
+        "name": "奇才",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "235": {
+    "id": 235,
+    "name": "界·孙权",
+    "nation": "吴",
+    "life": 4,
+    "skills": [
+      {
+        "name": "制衡",
+        "desc": ""
+      },
+      {
+        "name": "救援",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "236": {
+    "id": 236,
+    "name": "界·孙尚香",
+    "nation": "吴",
+    "life": 3,
+    "skills": [
+      {
+        "name": "结姻",
+        "desc": ""
+      },
+      {
+        "name": "枭姬",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "237": {
+    "id": 237,
+    "name": "界·甄姬",
+    "nation": "魏",
+    "life": 3,
+    "skills": [
+      {
+        "name": "洛神",
+        "desc": ""
+      },
+      {
+        "name": "倾国",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "238": {
+    "id": 238,
+    "name": "界·貂蝉",
+    "nation": "群",
+    "life": 3,
+    "skills": [
+      {
+        "name": "离间",
+        "desc": ""
+      },
+      {
+        "name": "闭月",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "239": {
+    "id": 239,
+    "name": "刘焉",
+    "nation": "群",
+    "life": 3,
+    "skills": [
+      {
+        "name": "图射",
+        "desc": ""
+      },
+      {
+        "name": "立牧",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "240": {
+    "id": 240,
+    "name": "潘濬",
+    "nation": "吴",
+    "life": 3,
+    "skills": [
+      {
+        "name": "观微",
+        "desc": ""
+      },
+      {
+        "name": "公清",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "406": {
+    "id": 406,
+    "name": "界·陈群",
+    "nation": "魏",
+    "life": 3,
+    "skills": [
+      {
+        "name": "定品",
+        "desc": ""
+      },
+      {
+        "name": "法恩",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "407": {
+    "id": 407,
+    "name": "王甫赵累",
+    "nation": "蜀",
+    "life": 4,
+    "skills": [
+      {
+        "name": "殉义",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "408": {
+    "id": 408,
+    "name": "周处",
+    "nation": "吴",
+    "life": 4,
+    "skills": [
+      {
+        "name": "乡害",
+        "desc": ""
+      },
+      {
+        "name": "除害",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "409": {
+    "id": 409,
+    "name": "周群",
+    "nation": "蜀",
+    "life": 3,
+    "skills": [
+      {
+        "name": "天算",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "410": {
+    "id": 410,
+    "name": "界·周仓",
+    "nation": "蜀",
+    "life": 4,
+    "skills": [
+      {
+        "name": "忠勇",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "411": {
+    "id": 411,
+    "name": "羊祜",
+    "nation": "群",
+    "life": 3,
+    "skills": [
+      {
+        "name": "明伐",
+        "desc": ""
+      },
+      {
+        "name": "戎备",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "412": {
+    "id": 412,
+    "name": "华歆",
+    "nation": "魏",
+    "life": 3,
+    "skills": [
+      {
+        "name": "渊清",
+        "desc": ""
+      },
+      {
+        "name": "疏陈",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "413": {
+    "id": 413,
+    "name": "许靖",
+    "nation": "蜀",
+    "life": 3,
+    "skills": [
+      {
+        "name": "博名",
+        "desc": ""
+      },
+      {
+        "name": "恶荐",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "414": {
+    "id": 414,
+    "name": "蔡贞姬",
+    "nation": "魏",
+    "life": 3,
+    "skills": [
+      {
+        "name": "舍裔",
+        "desc": ""
+      },
+      {
+        "name": "天音",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "415": {
+    "id": 415,
+    "name": "向宠",
+    "nation": "蜀",
+    "life": 4,
+    "skills": [
+      {
+        "name": "固营",
+        "desc": ""
+      },
+      {
+        "name": "睦阵",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "416": {
+    "id": 416,
+    "name": "刘璋",
+    "nation": "群",
+    "life": 3,
+    "skills": [
+      {
+        "name": "据土",
+        "desc": ""
+      },
+      {
+        "name": "邀虎",
+        "desc": ""
+      },
+      {
+        "name": "怀璧",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "417": {
+    "id": 417,
+    "name": "张仲景",
+    "nation": "群",
+    "life": 3,
+    "skills": [
+      {
+        "name": "济世",
+        "desc": ""
+      },
+      {
+        "name": "疗疫",
+        "desc": ""
+      },
+      {
+        "name": "病论",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "418": {
+    "id": 418,
+    "name": "张温",
+    "nation": "吴",
+    "life": 3,
+    "skills": [
+      {
+        "name": "戈帛",
+        "desc": ""
+      },
+      {
+        "name": "颂蜀",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "419": {
+    "id": 419,
+    "name": "谯周",
+    "nation": "蜀",
+    "life": 3,
+    "skills": [
+      {
+        "name": "知命",
+        "desc": ""
+      },
+      {
+        "name": "星卜",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "420": {
+    "id": 420,
+    "name": "文鸯",
+    "nation": "魏",
+    "life": 4,
+    "skills": [
+      {
+        "name": "却敌",
+        "desc": ""
+      },
+      {
+        "name": "椎锋",
+        "desc": ""
+      },
+      {
+        "name": "冲坚",
+        "desc": ""
+      },
+      {
+        "name": "仇决",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "421": {
+    "id": 421,
+    "name": "袁涣",
+    "nation": "魏",
+    "life": 3,
+    "skills": [
+      {
+        "name": "请决",
+        "desc": ""
+      },
+      {
+        "name": "奉节",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "422": {
+    "id": 422,
+    "name": "宗预",
+    "nation": "蜀",
+    "life": 3,
+    "skills": [
+      {
+        "name": "直辩",
+        "desc": ""
+      },
+      {
+        "name": "御严",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "423": {
+    "id": 423,
+    "name": "陈武董袭",
+    "nation": "吴",
+    "life": 4,
+    "skills": [
+      {
+        "name": "毅烈",
+        "desc": ""
+      },
+      {
+        "name": "奋命",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "424": {
+    "id": 424,
+    "name": "花鬘",
+    "nation": "蜀",
+    "life": 4,
+    "skills": [
+      {
+        "name": "象阵",
+        "desc": ""
+      },
+      {
+        "name": "芳踪",
+        "desc": ""
+      },
+      {
+        "name": "嬉战",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "425": {
+    "id": 425,
+    "name": "孙翊",
+    "nation": "吴",
+    "life": 4,
+    "skills": [
+      {
+        "name": "躁厉",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "427": {
+    "id": 427,
+    "name": "马元义",
+    "nation": "群",
+    "life": 4,
+    "skills": [
+      {
+        "name": "集兵",
+        "desc": ""
+      },
+      {
+        "name": "往京",
+        "desc": ""
+      },
+      {
+        "name": "谋篡",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "428": {
+    "id": 428,
+    "name": "崔琰",
+    "nation": "魏",
+    "life": 3,
+    "skills": [
+      {
+        "name": "雅俊",
+        "desc": ""
+      },
+      {
+        "name": "尊嫡",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "429": {
+    "id": 429,
+    "name": "蒋琬·改",
+    "nation": "蜀",
+    "life": 3,
+    "skills": [
+      {
+        "name": "镇庭",
+        "desc": ""
+      },
+      {
+        "name": "镇庭",
+        "desc": ""
+      },
+      {
+        "name": "尽瘁",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "430": {
+    "id": 430,
+    "name": "蒋钦",
+    "nation": "吴",
+    "life": 4,
+    "skills": [
+      {
+        "name": "俭衣",
+        "desc": ""
+      },
+      {
+        "name": "尚义",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "431": {
+    "id": 431,
+    "name": "阎圃",
+    "nation": "群",
+    "life": 3,
+    "skills": [
+      {
+        "name": "缓图",
+        "desc": ""
+      },
+      {
+        "name": "避祸",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "432": {
+    "id": 432,
+    "name": "界·顾雍",
+    "nation": "吴",
+    "life": 3,
+    "skills": [
+      {
+        "name": "慎行",
+        "desc": ""
+      },
+      {
+        "name": "秉壹",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "433": {
+    "id": 433,
+    "name": "界·蔡夫人",
+    "nation": "群",
+    "life": 3,
+    "skills": [
+      {
+        "name": "窃听",
+        "desc": ""
+      },
+      {
+        "name": "献州",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "434": {
+    "id": 434,
+    "name": "界·孙鲁班",
+    "nation": "吴",
+    "life": 3,
+    "skills": [
+      {
+        "name": "谮毁",
+        "desc": ""
+      },
+      {
+        "name": "骄矜",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "435": {
+    "id": 435,
+    "name": "界·曹真",
+    "nation": "魏",
+    "life": 4,
+    "skills": [
+      {
+        "name": "司敌",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "437": {
+    "id": 437,
+    "name": "毛玠",
+    "nation": "魏",
+    "life": 3,
+    "skills": [
+      {
+        "name": "秉清",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "438": {
+    "id": 438,
+    "name": "王双",
+    "nation": "魏",
+    "life": 4,
+    "skills": [
+      {
+        "name": "异勇",
+        "desc": ""
+      },
+      {
+        "name": "擅械",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "439": {
+    "id": 439,
+    "name": "孙寒华",
+    "nation": "吴",
+    "life": 3,
+    "skills": [
+      {
+        "name": "冲虚",
+        "desc": ""
+      },
+      {
+        "name": "妙剑",
+        "desc": ""
+      },
+      {
+        "name": "莲华",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "440": {
+    "id": 440,
+    "name": "谋·刘赪",
+    "nation": "群",
+    "life": 3,
+    "skills": [
+      {
+        "name": "掠影",
+        "desc": ""
+      },
+      {
+        "name": "莺舞",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "441": {
+    "id": 441,
+    "name": "谋·徐晃",
+    "nation": "魏",
+    "life": 4,
+    "skills": [
+      {
+        "name": "断粮",
+        "desc": ""
+      },
+      {
+        "name": "势迫",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "442": {
+    "id": 442,
+    "name": "谋·吕蒙",
+    "nation": "吴",
+    "life": 4,
+    "skills": [
+      {
+        "name": "克己",
+        "desc": ""
+      },
+      {
+        "name": "渡江",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "443": {
+    "id": 443,
+    "name": "谋·于禁",
+    "nation": "魏",
+    "life": 4,
+    "skills": [
+      {
+        "name": "狭援",
+        "desc": ""
+      },
+      {
+        "name": "节钺",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "445": {
+    "id": 445,
+    "name": "界·孙休",
+    "nation": "吴",
+    "life": 3,
+    "skills": [
+      {
+        "name": "宴诛",
+        "desc": ""
+      },
+      {
+        "name": "兴学",
+        "desc": ""
+      },
+      {
+        "name": "诏缚",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "446": {
+    "id": 446,
+    "name": "谋·华雄",
+    "nation": "群",
+    "life": 4,
+    "skills": [
+      {
+        "name": "耀武",
+        "desc": ""
+      },
+      {
+        "name": "扬威",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "447": {
+    "id": 447,
+    "name": "桥公",
+    "nation": "吴",
+    "life": 3,
+    "skills": [
+      {
+        "name": "遗珠",
+        "desc": ""
+      },
+      {
+        "name": "鸾俦",
+        "desc": ""
+      },
+      {
+        "name": "共患",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "448": {
+    "id": 448,
+    "name": "张昌蒲",
+    "nation": "魏",
+    "life": 3,
+    "skills": [
+      {
+        "name": "抵诽",
+        "desc": ""
+      },
+      {
+        "name": "严教",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "449": {
+    "id": 449,
+    "name": "皇甫嵩",
+    "nation": "群",
+    "life": 4,
+    "skills": [
+      {
+        "name": "讨乱",
+        "desc": ""
+      },
+      {
+        "name": "势击",
+        "desc": ""
+      },
+      {
+        "name": "整军",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "450": {
+    "id": 450,
+    "name": "吕范",
+    "nation": "吴",
+    "life": 3,
+    "skills": [
+      {
+        "name": "调度",
+        "desc": ""
+      },
+      {
+        "name": "典财",
+        "desc": ""
+      },
+      {
+        "name": "严纪",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "451": {
+    "id": 451,
+    "name": "朱儁",
+    "nation": "群",
+    "life": 4,
+    "skills": [
+      {
+        "name": "佯解",
+        "desc": ""
+      },
+      {
+        "name": "拒降",
+        "desc": ""
+      },
+      {
+        "name": "厚俸",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "452": {
+    "id": 452,
+    "name": "谋·杨婉",
+    "nation": "群",
+    "life": 3,
+    "skills": [
+      {
+        "name": "暝眩",
+        "desc": ""
+      },
+      {
+        "name": "陷仇",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "453": {
+    "id": 453,
+    "name": "谋·马超",
+    "nation": "蜀",
+    "life": 4,
+    "skills": [
+      {
+        "name": "铁骑",
+        "desc": ""
+      },
+      {
+        "name": "马术",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "454": {
+    "id": 454,
+    "name": "谋·张飞",
+    "nation": "蜀",
+    "life": 4,
+    "skills": [
+      {
+        "name": "咆哮",
+        "desc": ""
+      },
+      {
+        "name": "协击",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "455": {
+    "id": 455,
+    "name": "谋·赵云",
+    "nation": "蜀",
+    "life": 4,
+    "skills": [
+      {
+        "name": "龙胆",
+        "desc": ""
+      },
+      {
+        "name": "积著",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "472": {
+    "id": 472,
+    "name": "傅佥",
+    "nation": "蜀",
+    "life": 4,
+    "skills": [
+      {
+        "name": "破降",
+        "desc": ""
+      },
+      {
+        "name": "绝勇",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "473": {
+    "id": 473,
+    "name": "阮慧",
+    "nation": "魏",
+    "life": 3,
+    "skills": [
+      {
+        "name": "明察",
+        "desc": ""
+      },
+      {
+        "name": "敬重",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "492": {
+    "id": 492,
+    "name": "界·沮授",
+    "nation": "群",
+    "life": 3,
+    "skills": [
+      {
+        "name": "渐营",
+        "desc": ""
+      },
+      {
+        "name": "矢北",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "493": {
+    "id": 493,
+    "name": "谋·孙尚香",
+    "nation": "蜀",
+    "life": 4,
+    "skills": [
+      {
+        "name": "结姻",
+        "desc": ""
+      },
+      {
+        "name": "良助",
+        "desc": ""
+      },
+      {
+        "name": "枭姬",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "494": {
+    "id": 494,
+    "name": "马日磾",
+    "nation": "群",
+    "life": 3,
+    "skills": [
+      {
+        "name": "承业",
+        "desc": ""
+      },
+      {
+        "name": "补续",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "495": {
+    "id": 495,
+    "name": "王濬",
+    "nation": "群",
+    "life": 4,
+    "skills": [
+      {
+        "name": "筑舰",
+        "desc": ""
+      },
+      {
+        "name": "断索",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "496": {
+    "id": 496,
+    "name": "界·全琮",
+    "nation": "吴",
+    "life": 4,
+    "skills": [
+      {
+        "name": "邀名",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "497": {
+    "id": 497,
+    "name": "谋·夏侯氏",
+    "nation": "蜀",
+    "life": 3,
+    "skills": [
+      {
+        "name": "燕语",
+        "desc": ""
+      },
+      {
+        "name": "樵拾",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "498": {
+    "id": 498,
+    "name": "谋·曹操",
+    "nation": "魏",
+    "life": 4,
+    "skills": [
+      {
+        "name": "奸雄",
+        "desc": ""
+      },
+      {
+        "name": "清正",
+        "desc": ""
+      },
+      {
+        "name": "护驾",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "499": {
+    "id": 499,
+    "name": "谋·曹仁",
+    "nation": "魏",
+    "life": 4,
+    "skills": [
+      {
+        "name": "据守",
+        "desc": ""
+      },
+      {
+        "name": "解围",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "500": {
+    "id": 500,
+    "name": "谋·周瑜",
+    "nation": "吴",
+    "life": 3,
+    "skills": [
+      {
+        "name": "英姿",
+        "desc": ""
+      },
+      {
+        "name": "反间",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "501": {
+    "id": 501,
+    "name": "谋·甄姬",
+    "nation": "魏",
+    "life": 3,
+    "skills": [
+      {
+        "name": "洛神",
+        "desc": ""
+      },
+      {
+        "name": "倾国",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "502": {
+    "id": 502,
+    "name": "曹嵩",
+    "nation": "魏",
+    "life": 3,
+    "skills": [
+      {
+        "name": "亿金",
+        "desc": ""
+      },
+      {
+        "name": "惯纵",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "503": {
+    "id": 503,
+    "name": "界·吴懿",
+    "nation": "蜀",
+    "life": 4,
+    "skills": [
+      {
+        "name": "奔袭",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "504": {
+    "id": 504,
+    "name": "裴秀",
+    "nation": "群",
+    "life": 3,
+    "skills": [
+      {
+        "name": "行图",
+        "desc": ""
+      },
+      {
+        "name": "爵制",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "505": {
+    "id": 505,
+    "name": "界·朱治",
+    "nation": "吴",
+    "life": 4,
+    "skills": [
+      {
+        "name": "安国",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "506": {
+    "id": 506,
+    "name": "谋·貂蝉",
+    "nation": "群",
+    "life": 3,
+    "skills": [
+      {
+        "name": "离间",
+        "desc": ""
+      },
+      {
+        "name": "闭月",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "507": {
+    "id": 507,
+    "name": "谋·袁绍",
+    "nation": "群",
+    "life": 4,
+    "skills": [
+      {
+        "name": "乱击",
+        "desc": ""
+      },
+      {
+        "name": "血裔",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "508": {
+    "id": 508,
+    "name": "谋·庞统",
+    "nation": "蜀",
+    "life": 3,
+    "skills": [
+      {
+        "name": "连环",
+        "desc": ""
+      },
+      {
+        "name": "涅槃",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "509": {
+    "id": 509,
+    "name": "谋·刘备",
+    "nation": "蜀",
+    "life": 4,
+    "skills": [
+      {
+        "name": "仁德",
+        "desc": ""
+      },
+      {
+        "name": "章武",
+        "desc": ""
+      },
+      {
+        "name": "激将",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "510": {
+    "id": 510,
+    "name": "谋·姜维",
+    "nation": "蜀",
+    "life": 4,
+    "skills": [
+      {
+        "name": "挑衅",
+        "desc": ""
+      },
+      {
+        "name": "志继",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "511": {
+    "id": 511,
+    "name": "谋·法正",
+    "nation": "蜀",
+    "life": 3,
+    "skills": [
+      {
+        "name": "眩惑",
+        "desc": ""
+      },
+      {
+        "name": "恩怨",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "512": {
+    "id": 512,
+    "name": "谋·陈宫",
+    "nation": "群",
+    "life": 3,
+    "skills": [
+      {
+        "name": "明策",
+        "desc": ""
+      },
+      {
+        "name": "智迟",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "513": {
+    "id": 513,
+    "name": "谋·甘宁",
+    "nation": "吴",
+    "life": 4,
+    "skills": [
+      {
+        "name": "奇袭",
+        "desc": ""
+      },
+      {
+        "name": "奋威",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "514": {
+    "id": 514,
+    "name": "谋·黄盖",
+    "nation": "吴",
+    "life": 4,
+    "skills": [
+      {
+        "name": "苦肉",
+        "desc": ""
+      },
+      {
+        "name": "诈降",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "552": {
+    "id": 552,
+    "name": "谋·孙权",
+    "nation": "吴",
+    "life": 4,
+    "skills": [
+      {
+        "name": "制衡",
+        "desc": ""
+      },
+      {
+        "name": "统业",
+        "desc": ""
+      },
+      {
+        "name": "救援",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "553": {
+    "id": 553,
+    "name": "界·张嶷",
+    "nation": "蜀",
+    "life": 4,
+    "skills": [
+      {
+        "name": "怃戎",
+        "desc": ""
+      },
+      {
+        "name": "矢志",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "554": {
+    "id": 554,
+    "name": "十常侍",
+    "nation": "群",
+    "life": 1,
+    "skills": [
+      {
+        "name": "党锢",
+        "desc": ""
+      },
+      {
+        "name": "殁亡",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "555": {
+    "id": 555,
+    "name": "杨阜",
+    "nation": "魏",
+    "life": 3,
+    "skills": [
+      {
+        "name": "借兵",
+        "desc": ""
+      },
+      {
+        "name": "扞难",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "556": {
+    "id": 556,
+    "name": "谋·大乔",
+    "nation": "吴",
+    "life": 3,
+    "skills": [
+      {
+        "name": "国色",
+        "desc": ""
+      },
+      {
+        "name": "流离",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "648": {
+    "id": 648,
+    "name": "骥·李典",
+    "nation": "魏",
+    "life": 3,
+    "skills": [
+      {
+        "name": "断津",
+        "desc": ""
+      },
+      {
+        "name": "慨公",
+        "desc": ""
+      },
+      {
+        "name": "合御",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "649": {
+    "id": 649,
+    "name": "骥·乐进",
+    "nation": "魏",
+    "life": 4,
+    "skills": [
+      {
+        "name": "陷坚",
+        "desc": ""
+      },
+      {
+        "name": "折锐",
+        "desc": ""
+      },
+      {
+        "name": "合御",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "650": {
+    "id": 650,
+    "name": "星·法正",
+    "nation": "群",
+    "life": 3,
+    "skills": [
+      {
+        "name": "藏铗",
+        "desc": ""
+      },
+      {
+        "name": "堕洄",
+        "desc": ""
+      },
+      {
+        "name": "跃渊",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "651": {
+    "id": 651,
+    "name": "阳球",
+    "nation": "群",
+    "life": 4,
+    "skills": [
+      {
+        "name": "藏铗",
+        "desc": ""
+      },
+      {
+        "name": "堕洄",
+        "desc": ""
+      },
+      {
+        "name": "跃渊",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "652": {
+    "id": 652,
+    "name": "谋·朱然",
+    "nation": "吴",
+    "life": 4,
+    "skills": [
+      {
+        "name": "镇围",
+        "desc": ""
+      },
+      {
+        "name": "合援",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "653": {
+    "id": 653,
+    "name": "朱绩",
+    "nation": "吴",
+    "life": 3,
+    "skills": [
+      {
+        "name": "竭逐",
+        "desc": ""
+      },
+      {
+        "name": "还施",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "654": {
+    "id": 654,
+    "name": "谋·张郃",
+    "nation": "魏",
+    "life": 4,
+    "skills": [
+      {
+        "name": "巧变",
+        "desc": ""
+      },
+      {
+        "name": "料势",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "655": {
+    "id": 655,
+    "name": "国战于禁",
+    "nation": "魏",
+    "life": 4,
+    "skills": [
+      {
+        "name": "节钺",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "656": {
+    "id": 656,
+    "name": "谋·田豫",
+    "nation": "魏",
+    "life": 4,
+    "skills": [
+      {
+        "name": "震袭",
+        "desc": ""
+      },
+      {
+        "name": "扬师",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "657": {
+    "id": 657,
+    "name": "神马超",
+    "nation": "神",
+    "life": 4,
+    "skills": [
+      {
+        "name": "驭雳",
+        "desc": ""
+      },
+      {
+        "name": "霆威",
+        "desc": ""
+      },
+      {
+        "name": "寂灭",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "658": {
+    "id": 658,
+    "name": "彻里吉",
+    "nation": "群",
+    "life": 4,
+    "skills": [
+      {
+        "name": "驱乘",
+        "desc": ""
+      },
+      {
+        "name": "羌勇",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "659": {
+    "id": 659,
+    "name": "马腾",
+    "nation": "群",
+    "life": 4,
+    "skills": [
+      {
+        "name": "马术",
+        "desc": ""
+      },
+      {
+        "name": "乱年主公技，其他群势力角色出牌阶段限一次，其可弃置X张牌，对“雄争”角色造成1点伤害（X为此技能本轮发动次数）。",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "660": {
+    "id": 660,
+    "name": "势·孙綝",
+    "nation": "吴",
+    "life": 4,
+    "skills": [
+      {
+        "name": "逆固",
+        "desc": ""
+      },
+      {
+        "name": "戮连",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "661": {
+    "id": 661,
+    "name": "势·孙峻",
+    "nation": "吴",
+    "life": 3,
+    "skills": [
+      {
+        "name": "凶图",
+        "desc": ""
+      },
+      {
+        "name": "先率",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "662": {
+    "id": 662,
+    "name": "势·周瑜",
+    "nation": "吴",
+    "life": 4,
+    "skills": [
+      {
+        "name": "炽沄",
+        "desc": ""
+      },
+      {
+        "name": "焰洄",
+        "desc": ""
+      },
+      {
+        "name": "焚涛",
+        "desc": ""
+      },
+      {
+        "name": "雄姿",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "663": {
+    "id": 663,
+    "name": "界周妃",
+    "nation": "吴",
+    "life": 3,
+    "skills": [
+      {
+        "name": "良姻",
+        "desc": ""
+      },
+      {
+        "name": "箜声",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "664": {
+    "id": 664,
+    "name": "星王朗",
+    "nation": "群",
+    "life": 4,
+    "skills": [
+      {
+        "name": "负隅",
+        "desc": ""
+      },
+      {
+        "name": "瞻势",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "665": {
+    "id": 665,
+    "name": "势·曹真",
+    "nation": "魏",
+    "life": 4,
+    "skills": [
+      {
+        "name": "伺锋",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "666": {
+    "id": 666,
+    "name": "势·小乔",
+    "nation": "吴",
+    "life": 3,
+    "skills": [
+      {
+        "name": "合韵",
+        "desc": ""
+      },
+      {
+        "name": "音洄",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "667": {
+    "id": 667,
+    "name": "界严颜",
+    "nation": "蜀",
+    "life": 4,
+    "skills": [
+      {
+        "name": "拒战",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "668": {
+    "id": 668,
+    "name": "崔琰毛玠",
+    "nation": "魏",
+    "life": 3,
+    "skills": [
+      {
+        "name": "奉迎",
+        "desc": ""
+      },
+      {
+        "name": "征辟",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "669": {
+    "id": 669,
+    "name": "司马伷",
+    "nation": "魏",
+    "life": 3,
+    "skills": [
+      {
+        "name": "避锋",
+        "desc": ""
+      },
+      {
+        "name": "宿望",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "670": {
+    "id": 670,
+    "name": "势·贺齐",
+    "nation": "吴",
+    "life": 4,
+    "skills": [
+      {
+        "name": "闪袭",
+        "desc": ""
+      },
+      {
+        "name": "绮胄",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "671": {
+    "id": 671,
+    "name": "界王基",
+    "nation": "魏",
+    "life": 3,
+    "skills": [
+      {
+        "name": "奇制",
+        "desc": ""
+      },
+      {
+        "name": "进趋",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "672": {
+    "id": 672,
+    "name": "势·赵云",
+    "nation": "蜀",
+    "life": 4,
+    "skills": [
+      {
+        "name": "武翊",
+        "desc": ""
+      },
+      {
+        "name": "摧锋",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "673": {
+    "id": 673,
+    "name": "势·陈群",
+    "nation": "魏",
+    "life": 3,
+    "skills": [
+      {
+        "name": "定品",
+        "desc": ""
+      },
+      {
+        "name": "法恩",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "674": {
+    "id": 674,
+    "name": "谋郭攸之",
+    "nation": "蜀",
+    "life": 3,
+    "skills": [
+      {
+        "name": "裨阙",
+        "desc": ""
+      },
+      {
+        "name": "忠纯",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "675": {
+    "id": 675,
+    "name": "邴原",
+    "nation": "群",
+    "life": 3,
+    "skills": [
+      {
+        "name": "秉德",
+        "desc": ""
+      },
+      {
+        "name": "清滔",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "691": {
+    "id": 691,
+    "name": "苏越",
+    "nation": "魏",
+    "life": 4,
+    "skills": [
+      {
+        "name": "筑殿",
+        "desc": ""
+      },
+      {
+        "name": "罗材",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "692": {
+    "id": 692,
+    "name": "星马岱",
+    "nation": "群",
+    "life": 4,
+    "skills": [
+      {
+        "name": "隐锋",
+        "desc": ""
+      },
+      {
+        "name": "陇骁",
+        "desc": ""
+      },
+      {
+        "name": "决仇",
+        "desc": ""
+      },
+      {
+        "name": "马术",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "693": {
+    "id": 693,
+    "name": "界郭皇后",
+    "nation": "魏",
+    "life": 3,
+    "skills": [
+      {
+        "name": "矫诏",
+        "desc": ""
+      },
+      {
+        "name": "殚心",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "698": {
+    "id": 698,
+    "name": "魔曹植",
+    "nation": "魔",
+    "life": 3,
+    "skills": [
+      {
+        "name": "维清",
+        "desc": ""
+      },
+      {
+        "name": "式微",
+        "desc": ""
+      },
+      {
+        "name": "黍离",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "699": {
+    "id": 699,
+    "name": "丁姝",
+    "nation": "魏",
+    "life": 3,
+    "skills": [
+      {
+        "name": "照抚",
+        "desc": ""
+      },
+      {
+        "name": "泣留",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "602": {
+    "id": 602,
+    "name": "势·董昭",
+    "nation": "魏",
+    "life": 3,
+    "skills": [
+      {
+        "name": "妙略",
+        "desc": ""
+      },
+      {
+        "name": "迎驾",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "603": {
+    "id": 603,
+    "name": "王经",
+    "nation": "魏",
+    "life": 3,
+    "skills": [
+      {
+        "name": "阻进",
+        "desc": ""
+      },
+      {
+        "name": "节谏",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "605": {
+    "id": 605,
+    "name": "友·庞统",
+    "nation": "群",
+    "life": 3,
+    "skills": [
+      {
+        "name": "漫卷",
+        "desc": ""
+      },
+      {
+        "name": "养名",
+        "desc": ""
+      },
+      {
+        "name": "共砺",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "606": {
+    "id": 606,
+    "name": "友·徐庶",
+    "nation": "群",
+    "life": 3,
+    "skills": [
+      {
+        "name": "侠行",
+        "desc": ""
+      },
+      {
+        "name": "启诲",
+        "desc": ""
+      },
+      {
+        "name": "共砺",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "607": {
+    "id": 607,
+    "name": "谋·郭淮",
+    "nation": "魏",
+    "life": 4,
+    "skills": [
+      {
+        "name": "精策",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "608": {
+    "id": 608,
+    "name": "清河公主",
+    "nation": "魏",
+    "life": 3,
+    "skills": [
+      {
+        "name": "谮构",
+        "desc": ""
+      },
+      {
+        "name": "诽离",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "609": {
+    "id": 609,
+    "name": "娄圭",
+    "nation": "魏",
+    "life": 3,
+    "skills": [
+      {
+        "name": "灌沙",
+        "desc": ""
+      },
+      {
+        "name": "急御",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "610": {
+    "id": 610,
+    "name": "势·于吉",
+    "nation": "群",
+    "life": 3,
+    "skills": [
+      {
+        "name": "符济",
+        "desc": ""
+      },
+      {
+        "name": "道转",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "611": {
+    "id": 611,
+    "name": "杨弘",
+    "nation": "群",
+    "life": 3,
+    "skills": [
+      {
+        "name": "间计",
+        "desc": ""
+      },
+      {
+        "name": "远谟",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "612": {
+    "id": 612,
+    "name": "张布",
+    "nation": "吴",
+    "life": 3,
+    "skills": [
+      {
+        "name": "惩凶",
+        "desc": ""
+      },
+      {
+        "name": "妄专",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "613": {
+    "id": 613,
+    "name": "谋·吕布",
+    "nation": "群",
+    "life": 4,
+    "skills": [
+      {
+        "name": "无双",
+        "desc": ""
+      },
+      {
+        "name": "利驭",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "614": {
+    "id": 614,
+    "name": "吴珂",
+    "nation": "吴",
+    "life": 3,
+    "skills": [
+      {
+        "name": "谙达",
+        "desc": ""
+      },
+      {
+        "name": "助国",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "615": {
+    "id": 615,
+    "name": "势·魏延",
+    "nation": "蜀",
+    "life": 4,
+    "skills": [
+      {
+        "name": "壮誓",
+        "desc": ""
+      },
+      {
+        "name": "饮战",
+        "desc": ""
+      },
+      {
+        "name": "忠傲",
+        "desc": ""
+      },
+      {
+        "name": "狂骨",
+        "desc": ""
+      },
+      {
+        "name": "困奋",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "616": {
+    "id": 616,
+    "name": "孙韶",
+    "nation": "吴",
+    "life": 4,
+    "skills": [
+      {
+        "name": "敢决",
+        "desc": ""
+      },
+      {
+        "name": "筑墼",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "617": {
+    "id": 617,
+    "name": "势·陈到",
+    "nation": "蜀",
+    "life": 4,
+    "skills": [
+      {
+        "name": "往烈",
+        "desc": ""
+      },
+      {
+        "name": "弘毅",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "618": {
+    "id": 618,
+    "name": "庞羲",
+    "nation": "蜀",
+    "life": 3,
+    "skills": [
+      {
+        "name": "蓄业",
+        "desc": ""
+      },
+      {
+        "name": "匡襄",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "619": {
+    "id": 619,
+    "name": "势·陆郁生",
+    "nation": "吴",
+    "life": 3,
+    "skills": [
+      {
+        "name": "润微",
+        "desc": ""
+      },
+      {
+        "name": "霜怀",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "620": {
+    "id": 620,
+    "name": "势·黄祖",
+    "nation": "群",
+    "life": 4,
+    "skills": [
+      {
+        "name": "鸱张",
+        "desc": ""
+      },
+      {
+        "name": "断鞅",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "621": {
+    "id": 621,
+    "name": "笮融",
+    "nation": "群",
+    "life": 4,
+    "skills": [
+      {
+        "name": "浮图",
+        "desc": ""
+      },
+      {
+        "name": "净土",
+        "desc": ""
+      },
+      {
+        "name": "劫辨",
+        "desc": ""
+      },
+      {
+        "name": "佛宗",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "622": {
+    "id": 622,
+    "name": "势·张燕",
+    "nation": "群",
+    "life": 4,
+    "skills": [
+      {
+        "name": "飞径",
+        "desc": ""
+      },
+      {
+        "name": "骁戈",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "623": {
+    "id": 623,
+    "name": "势·田丰",
+    "nation": "群",
+    "life": 3,
+    "skills": [
+      {
+        "name": "刚鲠",
+        "desc": ""
+      },
+      {
+        "name": "死谏",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "630": {
+    "id": 630,
+    "name": "乐就",
+    "nation": "群",
+    "life": 4,
+    "skills": [
+      {
+        "name": "催进",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "631": {
+    "id": 631,
+    "name": "势·国渊",
+    "nation": "魏",
+    "life": 3,
+    "skills": [
+      {
+        "name": "清蹈",
+        "desc": ""
+      },
+      {
+        "name": "修耕",
+        "desc": ""
+      },
+      {
+        "name": "陈赦",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "632": {
+    "id": 632,
+    "name": "SP曹操",
+    "nation": "群",
+    "life": 4,
+    "skills": [
+      {
+        "name": "令法",
+        "desc": ""
+      },
+      {
+        "name": "治暗",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "633": {
+    "id": 633,
+    "name": "势·辛宪英",
+    "nation": "魏",
+    "life": 3,
+    "skills": [
+      {
+        "name": "诫节",
+        "desc": ""
+      },
+      {
+        "name": "清识",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "634": {
+    "id": 634,
+    "name": "孟达",
+    "nation": "群",
+    "life": 4,
+    "skills": [
+      {
+        "name": "积戾",
+        "desc": ""
+      },
+      {
+        "name": "恃术",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "635": {
+    "id": 635,
+    "name": "蒋济",
+    "nation": "魏",
+    "life": 3,
+    "skills": [
+      {
+        "name": "急筹",
+        "desc": ""
+      },
+      {
+        "name": "机论",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "636": {
+    "id": 636,
+    "name": "玄·毌丘俭",
+    "nation": "魏",
+    "life": 4,
+    "skills": [
+      {
+        "name": "摧阵",
+        "desc": ""
+      },
+      {
+        "name": "溃离",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "637": {
+    "id": 637,
+    "name": "崔芙",
+    "nation": "魏",
+    "life": 3,
+    "skills": [
+      {
+        "name": "裁裘",
+        "desc": ""
+      },
+      {
+        "name": "袭裳",
+        "desc": ""
+      },
+      {
+        "name": "褽装",
+        "desc": ""
+      },
+      {
+        "name": "褽装",
+        "desc": ""
+      },
+      {
+        "name": "褽装",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "638": {
+    "id": 638,
+    "name": "势·鲁肃",
+    "nation": "吴",
+    "life": 3,
+    "skills": [
+      {
+        "name": "好施",
+        "desc": ""
+      },
+      {
+        "name": "缔盟",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "639": {
+    "id": 639,
+    "name": "势·陈祗",
+    "nation": "蜀",
+    "life": 3,
+    "skills": [
+      {
+        "name": "权宠",
+        "desc": ""
+      },
+      {
+        "name": "任行",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "640": {
+    "id": 640,
+    "name": "势·钟会",
+    "nation": "魏",
+    "life": 4,
+    "skills": [
+      {
+        "name": "肆恣",
+        "desc": ""
+      },
+      {
+        "name": "挟志",
+        "desc": ""
+      },
+      {
+        "name": "迂难",
+        "desc": ""
+      },
+      {
+        "name": "克昌",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "641": {
+    "id": 641,
+    "name": "势·王昶",
+    "nation": "魏",
+    "life": 3,
+    "skills": [
+      {
+        "name": "开济",
+        "desc": ""
+      },
+      {
+        "name": "慑叛",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "642": {
+    "id": 642,
+    "name": "SP于禁",
+    "nation": "群",
+    "life": 4,
+    "skills": [
+      {
+        "name": "镇军",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "643": {
+    "id": 643,
+    "name": "势·邓艾",
+    "nation": "魏",
+    "life": 4,
+    "skills": [
+      {
+        "name": "屯田",
+        "desc": ""
+      },
+      {
+        "name": "凿险",
+        "desc": ""
+      },
+      {
+        "name": "急袭",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "644": {
+    "id": 644,
+    "name": "势·桓阶",
+    "nation": "魏",
+    "life": 4,
+    "skills": [
+      {
+        "name": "共谋",
+        "desc": ""
+      },
+      {
+        "name": "正朔",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "645": {
+    "id": 645,
+    "name": "神姜维",
+    "nation": "神",
+    "life": 4,
+    "skills": [
+      {
+        "name": "星魂",
+        "desc": ""
+      },
+      {
+        "name": "天涛",
+        "desc": ""
+      },
+      {
+        "name": "神霈",
+        "desc": ""
+      },
+      {
+        "name": "回天",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "646": {
+    "id": 646,
+    "name": "张既",
+    "nation": "魏",
+    "life": 3,
+    "skills": [
+      {
+        "name": "定镇",
+        "desc": ""
+      },
+      {
+        "name": "攸业",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "647": {
+    "id": 647,
+    "name": "骥·张辽",
+    "nation": "魏",
+    "life": 4,
+    "skills": [
+      {
+        "name": "冲垒",
+        "desc": ""
+      },
+      {
+        "name": "荡势",
+        "desc": ""
+      },
+      {
+        "name": "合御",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "557": {
+    "id": 557,
+    "name": "谋·孟获",
+    "nation": "蜀",
+    "life": 4,
+    "skills": [
+      {
+        "name": "祸首",
+        "desc": ""
+      },
+      {
+        "name": "再起",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "558": {
+    "id": 558,
+    "name": "牵招",
+    "nation": "魏",
+    "life": 4,
+    "skills": [
+      {
+        "name": "势吓",
+        "desc": ""
+      },
+      {
+        "name": "镇抚",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "559": {
+    "id": 559,
+    "name": "濮阳兴",
+    "nation": "吴",
+    "life": 4,
+    "skills": [
+      {
+        "name": "征建",
+        "desc": ""
+      },
+      {
+        "name": "众斥",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "560": {
+    "id": 560,
+    "name": "界·曹休",
+    "nation": "魏",
+    "life": 4,
+    "skills": [
+      {
+        "name": "千驹",
+        "desc": ""
+      },
+      {
+        "name": "倾袭",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "561": {
+    "id": 561,
+    "name": "谋·孙策",
+    "nation": "吴",
+    "life": 4,
+    "skills": [
+      {
+        "name": "激昂",
+        "desc": ""
+      },
+      {
+        "name": "魂姿",
+        "desc": ""
+      },
+      {
+        "name": "制霸",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "562": {
+    "id": 562,
+    "name": "郭女王",
+    "nation": "魏",
+    "life": 3,
+    "skills": [
+      {
+        "name": "易宠",
+        "desc": ""
+      },
+      {
+        "name": "诬诽",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "564": {
+    "id": 564,
+    "name": "界·朱桓",
+    "nation": "吴",
+    "life": 4,
+    "skills": [
+      {
+        "name": "奋励",
+        "desc": ""
+      },
+      {
+        "name": "平寇",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "565": {
+    "id": 565,
+    "name": "谋·祝融",
+    "nation": "蜀",
+    "life": 4,
+    "skills": [
+      {
+        "name": "烈刃",
+        "desc": ""
+      },
+      {
+        "name": "巨象",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "566": {
+    "id": 566,
+    "name": "阎象",
+    "nation": "群",
+    "life": 3,
+    "skills": [
+      {
+        "name": "苦谏",
+        "desc": ""
+      },
+      {
+        "name": "睿敛",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "567": {
+    "id": 567,
+    "name": "星·周不疑",
+    "nation": "魏",
+    "life": 3,
+    "skills": [
+      {
+        "name": "慧夭",
+        "desc": ""
+      },
+      {
+        "name": "雀颂",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "568": {
+    "id": 568,
+    "name": "神华佗",
+    "nation": "神",
+    "life": 3,
+    "skills": [
+      {
+        "name": "五灵",
+        "desc": ""
+      },
+      {
+        "name": "游医",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "569": {
+    "id": 569,
+    "name": "谋·卢植",
+    "nation": "群",
+    "life": 3,
+    "skills": [
+      {
+        "name": "明任",
+        "desc": ""
+      },
+      {
+        "name": "贞良",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "570": {
+    "id": 570,
+    "name": "鲍信",
+    "nation": "群",
+    "life": 4,
+    "skills": [
+      {
+        "name": "募讨",
+        "desc": ""
+      },
+      {
+        "name": "毅谋",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "572": {
+    "id": 572,
+    "name": "谋·关羽",
+    "nation": "蜀",
+    "life": 4,
+    "skills": [
+      {
+        "name": "武圣",
+        "desc": ""
+      },
+      {
+        "name": "义绝",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "573": {
+    "id": 573,
+    "name": "胡班",
+    "nation": "魏",
+    "life": 4,
+    "skills": [
+      {
+        "name": "义烈",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "574": {
+    "id": 574,
+    "name": "陈珪",
+    "nation": "群",
+    "life": 3,
+    "skills": [
+      {
+        "name": "诡谋",
+        "desc": ""
+      },
+      {
+        "name": "州贤",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "576": {
+    "id": 576,
+    "name": "谋·曹丕",
+    "nation": "魏",
+    "life": 3,
+    "skills": [
+      {
+        "name": "行殇",
+        "desc": ""
+      },
+      {
+        "name": "放逐",
+        "desc": ""
+      },
+      {
+        "name": "颂威",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "577": {
+    "id": 577,
+    "name": "谋·黄月英",
+    "nation": "蜀",
+    "life": 3,
+    "skills": [
+      {
+        "name": "集智",
+        "desc": ""
+      },
+      {
+        "name": "奇才",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "578": {
+    "id": 578,
+    "name": "谋·小乔",
+    "nation": "吴",
+    "life": 3,
+    "skills": [
+      {
+        "name": "天香",
+        "desc": ""
+      },
+      {
+        "name": "红颜",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "579": {
+    "id": 579,
+    "name": "木鹿大王",
+    "nation": "群",
+    "life": 3,
+    "skills": [
+      {
+        "name": "兽法",
+        "desc": ""
+      },
+      {
+        "name": "咒鳞",
+        "desc": ""
+      },
+      {
+        "name": "御象",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "580": {
+    "id": 580,
+    "name": "霍峻",
+    "nation": "蜀",
+    "life": 4,
+    "skills": [
+      {
+        "name": "伺怠",
+        "desc": ""
+      },
+      {
+        "name": "竭御",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "581": {
+    "id": 581,
+    "name": "神鲁肃",
+    "nation": "神",
+    "life": 3,
+    "skills": [
+      {
+        "name": "榻谟",
+        "desc": ""
+      },
+      {
+        "name": "定州",
+        "desc": ""
+      },
+      {
+        "name": "智盟",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "583": {
+    "id": 583,
+    "name": "谋·夏侯惇",
+    "nation": "魏",
+    "life": 4,
+    "skills": [
+      {
+        "name": "刚烈",
+        "desc": ""
+      },
+      {
+        "name": "清俭",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "584": {
+    "id": 584,
+    "name": "曹髦",
+    "nation": "魏",
+    "life": 3,
+    "skills": [
+      {
+        "name": "潜龙",
+        "desc": ""
+      },
+      {
+        "name": "卫统",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "587": {
+    "id": 587,
+    "name": "谋·公孙瓒",
+    "nation": "群",
+    "life": 4,
+    "skills": [
+      {
+        "name": "义从",
+        "desc": ""
+      },
+      {
+        "name": "趫猛",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "588": {
+    "id": 588,
+    "name": "司马孚",
+    "nation": "魏",
+    "life": 3,
+    "skills": [
+      {
+        "name": "蹒襄",
+        "desc": ""
+      },
+      {
+        "name": "臣节",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "589": {
+    "id": 589,
+    "name": "谋·韩当",
+    "nation": "吴",
+    "life": 4,
+    "skills": [
+      {
+        "name": "弓骑",
+        "desc": ""
+      },
+      {
+        "name": "解烦",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "590": {
+    "id": 590,
+    "name": "谋·陆逊",
+    "nation": "吴",
+    "life": 3,
+    "skills": [
+      {
+        "name": "谦逊",
+        "desc": ""
+      },
+      {
+        "name": "连营",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "591": {
+    "id": 591,
+    "name": "来敏",
+    "nation": "蜀",
+    "life": 3,
+    "skills": [
+      {
+        "name": "来寿",
+        "desc": ""
+      },
+      {
+        "name": "乱群",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "593": {
+    "id": 593,
+    "name": "张奋",
+    "nation": "吴",
+    "life": 4,
+    "skills": [
+      {
+        "name": "渠冲",
+        "desc": ""
+      },
+      {
+        "name": "逊节",
+        "desc": ""
+      },
+      {
+        "name": "大攻车·进击",
+        "desc": ""
+      },
+      {
+        "name": "大攻车·守御",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "594": {
+    "id": 594,
+    "name": "文钦",
+    "nation": "魏",
+    "life": 4,
+    "skills": [
+      {
+        "name": "孛明",
+        "desc": ""
+      },
+      {
+        "name": "仇铓",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "595": {
+    "id": 595,
+    "name": "SP甄姬",
+    "nation": "群",
+    "life": 3,
+    "skills": [
+      {
+        "name": "博鉴",
+        "desc": ""
+      },
+      {
+        "name": "济危",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "596": {
+    "id": 596,
+    "name": "贾充",
+    "nation": "群",
+    "life": 3,
+    "skills": [
+      {
+        "name": "悖逆",
+        "desc": ""
+      },
+      {
+        "name": "定法",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "597": {
+    "id": 597,
+    "name": "谋·贾诩",
+    "nation": "群",
+    "life": 3,
+    "skills": [
+      {
+        "name": "完杀",
+        "desc": ""
+      },
+      {
+        "name": "乱武",
+        "desc": ""
+      },
+      {
+        "name": "帷幕",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "598": {
+    "id": 598,
+    "name": "谋·诸葛瑾",
+    "nation": "吴",
+    "life": 3,
+    "skills": [
+      {
+        "name": "缓释",
+        "desc": ""
+      },
+      {
+        "name": "弘援",
+        "desc": ""
+      },
+      {
+        "name": "明哲",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "599": {
+    "id": 599,
+    "name": "司马昭",
+    "nation": "魏",
+    "life": 3,
+    "skills": [
+      {
+        "name": "挟征",
+        "desc": ""
+      },
+      {
+        "name": "谦吞",
+        "desc": ""
+      },
+      {
+        "name": "威肆",
+        "desc": ""
+      },
+      {
+        "name": "昭凶",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "600": {
+    "id": 600,
+    "name": "势·太史慈",
+    "nation": "吴",
+    "life": 4,
+    "skills": [
+      {
+        "name": "酣战",
+        "desc": ""
+      },
+      {
+        "name": "战烈",
+        "desc": ""
+      },
+      {
+        "name": "振锋",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  },
+  "601": {
+    "id": 601,
+    "name": "星·董卓",
+    "nation": "群",
+    "life": 3,
+    "skills": [
+      {
+        "name": "雄进",
+        "desc": ""
+      },
+      {
+        "name": "镇边",
+        "desc": ""
+      },
+      {
+        "name": "暴袭",
+        "desc": ""
+      }
+    ],
+    "needs_details": true
+  }
+}

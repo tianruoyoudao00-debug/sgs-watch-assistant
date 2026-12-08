@@ -1,0 +1,79 @@
+[
+  {
+    "key": "derived:90:1:0",
+    "name": "崩坏",
+    "parent": "举义",
+    "owner": 90,
+    "owner_name": "诸葛诞"
+  },
+  {
+    "key": "derived:96:1:0",
+    "name": "止息",
+    "parent": "魅步",
+    "owner": 96,
+    "owner_name": "孙鲁育"
+  },
+  {
+    "key": "derived:63:1:0",
+    "name": "妄尊",
+    "parent": "觊玺",
+    "owner": 63,
+    "owner_name": "界·袁术"
+  },
+  {
+    "key": "derived:68:1:0",
+    "name": "马术",
+    "parent": "单骑",
+    "owner": 68,
+    "owner_name": "SP关羽"
+  },
+  {
+    "key": "derived:146:1:0",
+    "name": "极略",
+    "parent": "拜印",
+    "owner": 146,
+    "owner_name": "神司马懿"
+  },
+  {
+    "key": "derived:288:0:0",
+    "name": "奸雄",
+    "parent": "凌人",
+    "owner": 288,
+    "owner_name": "曹婴"
+  },
+  {
+    "key": "derived:313:0:0",
+    "name": "连环",
+    "parent": "荐杰",
+    "owner": 313,
+    "owner_name": "司马徽"
+  },
+  {
+    "key": "derived:266:0:0",
+    "name": "帷幕",
+    "parent": "谦冲",
+    "owner": 266,
+    "owner_name": "王元姬"
+  },
+  {
+    "key": "derived:266:0:1",
+    "name": "明哲",
+    "parent": "谦冲",
+    "owner": 266,
+    "owner_name": "王元姬"
+  },
+  {
+    "key": "derived:280:1:0",
+    "name": "武圣",
+    "parent": "许身",
+    "owner": 280,
+    "owner_name": "鲍三娘"
+  },
+  {
+    "key": "derived:229:1:0",
+    "name": "残韵",
+    "parent": "绝响",
+    "owner": 229,
+    "owner_name": "嵇康"
+  }
+]

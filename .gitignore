@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+build/
+dist/
+.env
+.env.*
+*.log
+runtime-data/
+generals.json
+*.tmp
+.DS_Store
